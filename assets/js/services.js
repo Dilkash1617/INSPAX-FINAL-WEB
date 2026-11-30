@@ -293,6 +293,81 @@
       ...choices.map((n) => new Option(n, n)),
     );
     input.value = selected;
+    input.dispatchEvent(new Event("change", { bubbles: true }));
+  }
+  function setupMobileService(dialog, form) {
+    const select = form.elements.service;
+    const nativeLabel = select.closest("label");
+    const mobile = dialog.querySelector(".ix-mobile-service");
+    const toggle = mobile.querySelector("[data-service-toggle]");
+    const panel = mobile.querySelector("#ix-mobile-service-options");
+    const filter = mobile.querySelector("[data-service-filter]");
+    const list = mobile.querySelector("[data-service-options]");
+    const value = mobile.querySelector("#ix-mobile-service-value");
+    const media = matchMedia("(max-width: 767px), (pointer: coarse)");
+    function close() {
+      panel.hidden = true;
+      toggle.setAttribute("aria-expanded", "false");
+    }
+    function refresh() {
+      value.textContent = select.value || "Select your service";
+      toggle.removeAttribute("aria-invalid");
+      list.replaceChildren(
+        ...Array.from(select.options)
+          .filter((o) => o.value)
+          .map((o) => {
+            const b = document.createElement("button");
+            b.type = "button";
+            b.textContent = o.text;
+            b.dataset.value = o.value;
+            b.setAttribute("aria-pressed", String(o.value === select.value));
+            return b;
+          }),
+      );
+      filter.value = "";
+    }
+    function mode() {
+      mobile.hidden = !media.matches;
+      nativeLabel.classList.toggle("ix-service-native-hidden", media.matches);
+      select.required = !media.matches;
+      close();
+    }
+    toggle.addEventListener("click", () => {
+      if (!panel.hidden) {
+        close();
+        return;
+      }
+      refresh();
+      panel.hidden = false;
+      toggle.setAttribute("aria-expanded", "true");
+    });
+    filter.addEventListener("input", () => {
+      const q = filter.value.trim().toLowerCase();
+      for (const b of list.children)
+        b.hidden = !b.textContent.toLowerCase().includes(q);
+    });
+    list.addEventListener("click", (e) => {
+      const b = e.target.closest("button[data-value]");
+      if (!b) return;
+      select.value = b.dataset.value;
+      select.dispatchEvent(new Event("change", { bubbles: true }));
+      close();
+      toggle.focus();
+    });
+    select.addEventListener("change", refresh);
+    dialog.addEventListener("close", close);
+    if (media.addEventListener) media.addEventListener("change", mode);
+    else media.addListener(mode);
+    mode();
+    refresh();
+    return () => {
+      if (!media.matches || select.value) return true;
+      toggle.setAttribute("aria-invalid", "true");
+      form.querySelector("[data-quote-status]").textContent =
+        "Please select your required service.";
+      toggle.focus();
+      return false;
+    };
   }
   function loadQuote() {
     return (quoteDialogPromise ||= (async () => {
@@ -304,10 +379,11 @@
       dialog
         .querySelector("[data-quote-close]")
         .addEventListener("click", () => dialog.close());
+      const validateService = setupMobileService(dialog, form);
       let submitting = false;
       form.addEventListener("submit", async (e) => {
         e.preventDefault();
-        if (submitting || !form.reportValidity()) return;
+        if (submitting || !form.reportValidity() || !validateService()) return;
         const status = form.querySelector("[data-quote-status]"),
           button = e.submitter || form.querySelector("button[type=submit]");
         const file = form.elements.document.files[0];

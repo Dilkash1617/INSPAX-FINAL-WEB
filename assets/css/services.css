@@ -636,7 +636,62 @@ img {
 }
 
 /* Services dropdown: keep search visible and scroll only results. */
-.ix-header #ix-services:not([hidden]) { display:flex; flex-direction:column; overflow:hidden; min-width:0; }
-.ix-header #ix-services > label { flex-shrink:0; }
-.ix-header #ix-services [data-service-menu] { overflow-y:auto; min-height:0; overscroll-behavior:contain; overflow-wrap:anywhere; }
-@media (min-width:1451px) { .ix-header #ix-services { left:0; right:auto; } }
+.ix-header #ix-services:not([hidden]) {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  min-width: 0;
+}
+.ix-header #ix-services > label {
+  flex-shrink: 0;
+}
+.ix-header #ix-services [data-service-menu] {
+  overflow-y: auto;
+  min-height: 0;
+  overscroll-behavior: contain;
+  overflow-wrap: anywhere;
+}
+@media (min-width: 1451px) {
+  .ix-header #ix-services {
+    left: 0;
+    right: auto;
+  }
+}
+
+/* Quotation form - mobile compatibility */
+@media (max-width: 768px) {
+  #ix-quote-dialog {
+    width: 94vw;
+    max-width: 94vw;
+    max-height: 90vh;
+    max-height: 90dvh;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    padding: 16px;
+  }
+  #ix-quote-dialog .ix-q-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+  #ix-quote-dialog select {
+    width: 100%;
+    min-height: 48px;
+    font-size: 16px;
+    pointer-events: auto;
+    touch-action: manipulation;
+    cursor: pointer;
+    -webkit-appearance: menulist;
+    appearance: auto;
+  }
+  #ix-quote-dialog input,
+  #ix-quote-dialog textarea {
+    font-size: 16px;
+    min-height: 48px;
+  }
+  #ix-quote-dialog label {
+    min-width: 0;
+  }
+  #ix-quote-dialog button {
+    touch-action: manipulation;
+  }
+}

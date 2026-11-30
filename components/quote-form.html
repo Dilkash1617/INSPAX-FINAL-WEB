@@ -58,12 +58,35 @@
           <option>Steel Plants</option>
           <option>Other</option>
         </select></label
-      ><label>
+      ><label for="ix-service-select">
         Required service
-        <select name="service" required>
+        <select id="ix-service-select" name="service" required>
           <option value="">Select your service</option>
         </select>
       </label>
+      <div class="ix-mobile-service" hidden>
+        <span id="ix-mobile-service-label">Required service</span>
+        <button
+          type="button"
+          data-service-toggle
+          aria-expanded="false"
+          aria-controls="ix-mobile-service-options"
+          aria-labelledby="ix-mobile-service-label ix-mobile-service-value"
+        >
+          <span id="ix-mobile-service-value">Select your service</span
+          ><span aria-hidden="true">▾</span>
+        </button>
+        <div id="ix-mobile-service-options" hidden>
+          <input
+            type="search"
+            data-service-filter
+            aria-label="Search services"
+            placeholder="Search services"
+            autocomplete="off"
+          />
+          <div data-service-options></div>
+        </div>
+      </div>
       <label>Project location<input maxlength="150" name="location" /></label
       ><label class="ix-q-full"
         >Brief scope / requirements<textarea
@@ -88,3 +111,67 @@
     <small>Your enquiry will be sent to our team by email.</small>
   </form>
 </dialog>
+
+<style>
+  #ix-quote-dialog .ix-mobile-service[hidden],
+  #ix-quote-dialog #ix-mobile-service-options[hidden],
+  #ix-quote-dialog [data-service-options] button[hidden] {
+    display: none !important;
+  }
+  #ix-quote-dialog .ix-mobile-service {
+    min-width: 0;
+    font-weight: 600;
+  }
+  #ix-quote-dialog [data-service-toggle] {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    text-align: left;
+    width: 100%;
+    margin-top: 5px;
+    background: #fff;
+    color: #172b42;
+    border: 1px solid #aebdce;
+    border-radius: 5px;
+    padding: 10px;
+    font: inherit;
+    min-height: 44px;
+    touch-action: manipulation;
+  }
+  #ix-quote-dialog #ix-mobile-service-options {
+    background: #fff;
+    color: #172b42;
+    padding: 6px;
+    border-radius: 5px;
+    margin-top: 4px;
+  }
+  #ix-quote-dialog [data-service-options] {
+    max-height: min(36vh, 280px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+  #ix-quote-dialog [data-service-options] button {
+    display: block;
+    width: 100%;
+    text-align: left;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    background: #fff;
+    color: #172b42;
+    border-radius: 0;
+    border-bottom: 1px solid #e0e6ed;
+    font: inherit;
+    font-weight: 400;
+    min-height: 44px;
+    padding: 10px;
+    touch-action: manipulation;
+  }
+  #ix-quote-dialog [data-service-options] button[aria-pressed="true"] {
+    background: #e4edf6;
+  }
+  #ix-quote-dialog label.ix-service-native-hidden {
+    display: none !important;
+  }
+</style>
