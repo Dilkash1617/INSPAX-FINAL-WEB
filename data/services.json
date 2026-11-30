@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "CRACK-ASSESSMENT-MONITORING-inde",
+    "name": "Crack Assessment and Monitoring (Width and Propagation)",
+    "category": "Structural & Asset Integrity",
+    "url": "CRACK-ASSESSMENT-MONITORING-inde.html",
+    "description": "Crack mapping, width measurement, propagation monitoring and structural assessment services by Inspax. Request a site inspection and monitoring plan.",
+    "image": "assets/images/CRACK/CRACK-HERO-COVER.png"
+  },
+  {
+    "id": "Certified-NDT",
+    "name": "Certified NDT & Technical Training Programs",
+    "category": "Technical Training",
+    "url": "Certified-NDT.html",
+    "description": "Certified NDT and technical training programs by Inspax.",
+    "image": "fourth.img.png"
+  },
+  {
+    "id": "DFT-SERVICE-index",
+    "name": "Paint & Coating Thickness Measurement (DFT)",
+    "category": "Paint & Coating Inspection",
+    "url": "DFT-SERVICE-index.html",
+    "description": "Professional Paint and Coating Thickness Measurement, Dry Film Thickness (DFT) inspection and quality assurance services by Inspax Inspection & Certification Consultants.",
+    "image": "assets/images/DFT-SERVICE-index-fallback.svg"
+  },
+  {
+    "id": "GRP-SERVICE-index",
+    "name": "Ground Penetrating Radar (GPR)",
+    "category": "Structural & Asset Integrity",
+    "url": "GRP-SERVICE-index.html",
+    "description": "Ground penetrating radar services for concrete scanning, underground utility mapping and subsurface investigation.",
+    "image": "assets/images/GRP-SERVICE-index-fallback.svg"
+  },
+  {
+    "id": "HYSTERESIS-LOOP-ANALYSIS-index",
+    "name": "Hysteresis Loop Analysis (Magnetic Behavior)",
+    "category": "Material & Product Testing",
+    "url": "HYSTERESIS-LOOP-ANALYSIS-index.html",
+    "description": "Magnetic hysteresis loop analysis, B-H curves, coercivity, remanence, permeability and magnetic loss characterization.",
+    "image": "assets/images/HYSTERESIS-LOOP-ANALYSIS-index-fallback.svg"
+  },
+  {
+    "id": "INDUSTRIAL-QA-QC-SKILL-index",
+    "name": "Industrial QA/QC Skills Bootcamp",
+    "category": "Technical Training",
+    "url": "INDUSTRIAL-QA-QC-SKILL-index.html",
+    "description": "One-week practical Industrial QA/QC Skills Bootcamp covering drawings, codes, quality documentation, NDT basics and inspection practices.",
+    "image": "assets/images/INDUSTRIAL-QA-QC-SKILL-index-fallback.svg"
+  },
+  {
+    "id": "Plant-Risk-Ass",
+    "name": "Plant Risk Assessment & Structural Audits",
+    "category": "Structural & Asset Integrity",
+    "url": "Plant-Risk-Ass.html",
+    "description": "Inspax provides industrial plant risk assessment, structural stability audits, foundation integrity inspections, safety barrier mapping and mechanical stress integrity assessments.",
+    "image": "assets/images/Plant-Risk-Ass-fallback.svg"
+  },
+  {
+    "id": "Refractive-Index-Density-testing-index",
+    "name": "Refractive Index / Density Testing",
+    "category": "Material & Product Testing",
+    "url": "Refractive-Index-Density-testing-index.html",
+    "description": "Independent refractive index and density testing for chemicals, fuels and industrial materials by Inspax.",
+    "image": "assets/images/Refractive-Index-Density-testing-index-fallback.svg"
+  },
+  {
+    "id": "SEALANT-JOINT-TESTING-index",
+    "name": "Sealant and Joint Testing (Compression Set, Durability)",
+    "category": "Material & Product Testing",
+    "url": "SEALANT-JOINT-TESTING-index.html",
+    "description": "Sealant and joint testing, compression set, cyclic movement and durability assessment by Inspax.",
+    "image": "assets/images/SEALANT-JOINT-TESTING-index-fallback.svg"
+  },
+  {
+    "id": "TECHNICAL-TRANING-index",
+    "name": "Specialized Technical Training (Sector-Specific)",
+    "category": "Technical Training",
+    "url": "TECHNICAL-TRANING-index.html",
+    "description": "Sector-specific technical training in mechanical, electrical, welding and industrial safety for oil and gas, renewable energy, pipelines and power generation.",
+    "image": "assets/images/TECHNICAL-TRANING-index-fallback.svg"
+  },
+  {
+    "id": "TPI,BGAS-service",
+    "name": "Third-Party Inspection (TPI) & BGAS/NACE Audits",
+    "category": "Paint & Coating Inspection",
+    "url": "TPI,BGAS-service.html",
+    "description": "Inspax provides Third Party Inspection, mechanical equipment quality surveillance, BGAS/NACE coating audits and infrastructure QA/QC services.",
+    "image": "assets/images/TPI,BGAS-service-fallback.svg"
+  },
+  {
+    "id": "WATER-INGRESS-TESTING-index",
+    "name": "Water Ingress Testing (IP Rating)",
+    "category": "Material & Product Testing",
+    "url": "WATER-INGRESS-TESTING-index.html",
+    "description": "Water ingress testing for enclosures, electrical devices and industrial products. Explore IP rating test requirements and request a quotation from Inspax.",
+    "image": "assets/images/WATER-INGRESS-TESTING-index-fallback.svg"
+  },
+  {
+    "id": "ndt-services",
+    "name": "Non-Destructive Testing Services",
+    "category": "Non-Destructive Testing",
+    "url": "ndt-services.html",
+    "description": "Explore Inspax industrial Non-Destructive Testing services, including conventional NDT, PAUT, TOFD, ultrasonic testing, radiography and pipeline integrity inspection.",
+    "image": "assets/images/ndt-services-fallback.svg"
+  },
+  {
+    "id": "inspection-crew-multi-skilled-team",
+    "name": "Inspection Crew (Multi-Skilled Team)",
+    "category": "Structural & Asset Integrity",
+    "url": "inspection-crew-multi-skilled-team.html",
+    "description": "Coordinated inspection personnel for multidisciplinary project quality surveillance. Request a project-specific scope from Inspax.",
+    "image": "assets/images/inspection-crew-multi-skilled-team.svg"
+  },
+  {
+    "id": "ultrasonic-velocity-profile-uvp-weld-quality",
+    "name": "Ultrasonic Velocity Profile (UVP) Weld Quality",
+    "category": "Non-Destructive Testing",
+    "url": "ultrasonic-velocity-profile-uvp-weld-quality.html",
+    "description": "Feasibility assessment of ultrasonic velocity profiling for weld evaluation; UVP is not automatically a qualified weld flaw detection method. Request a project-specific scope from Inspax.",
+    "image": "assets/images/ultrasonic-velocity-profile-uvp-weld-quality.svg"
+  },
+  {
+    "id": "welding-inspector-certification-verifier",
+    "name": "Welding Inspector / Certification Verifier",
+    "category": "Paint & Coating Inspection",
+    "url": "welding-inspector-certification-verifier.html",
+    "description": "Independent review of welding workmanship and qualification documentation. Request a project-specific scope from Inspax.",
+    "image": "assets/images/welding-inspector-certification-verifier.svg"
+  },
+  {
+    "id": "concrete-cube-testing-compressive-strength",
+    "name": "Concrete Cube Testing (Compressive Strength)",
+    "category": "Material & Product Testing",
+    "url": "concrete-cube-testing-compressive-strength.html",
+    "description": "Compressive strength evaluation of concrete cube specimens. Request a project-specific scope from Inspax.",
+    "image": "assets/images/concrete-cube-testing-compressive-strength.svg"
+  },
+  {
+    "id": "vibration-monitoring-continuous-equipment-health",
+    "name": "Vibration Monitoring (Continuous) Equipment Health",
+    "category": "Structural & Asset Integrity",
+    "url": "vibration-monitoring-continuous-equipment-health.html",
+    "description": "Trend-based monitoring of rotating machinery vibration. Request a project-specific scope from Inspax.",
+    "image": "assets/images/vibration-monitoring-continuous-equipment-health.svg"
+  },
+  {
+    "id": "electrical-safety-testing-high-voltage",
+    "name": "Electrical Safety Testing (High Voltage)",
+    "category": "Material & Product Testing",
+    "url": "electrical-safety-testing-high-voltage.html",
+    "description": "Assessment of high-voltage electrical insulation and safety against specified requirements. Request a project-specific scope from Inspax.",
+    "image": "assets/images/electrical-safety-testing-high-voltage.svg"
+  },
+  {
+    "id": "itp-preparation-support-services",
+    "name": "ITP Preparation Support Services",
+    "category": "Structural & Asset Integrity",
+    "url": "itp-preparation-support-services.html",
+    "description": "Preparation of inspection and test plans aligned with project quality requirements. Request a project-specific scope from Inspax.",
+    "image": "assets/images/itp-preparation-support-services.svg"
+  },
+  {
+    "id": "asnt-level-i-ndt-certification-courses",
+    "name": "ASNT Level I NDT Certification Courses",
+    "category": "Technical Training",
+    "url": "asnt-level-i-ndt-certification-courses.html",
+    "description": "Foundational method-specific NDT training for personnel working under appropriate supervision. Request a project-specific scope from Inspax.",
+    "image": "assets/images/asnt-level-i-ndt-certification-courses.svg"
+  },
+  {
+    "id": "asnt-level-iii-ndt-certification-courses",
+    "name": "ASNT Level III NDT Certification Courses",
+    "category": "Technical Training",
+    "url": "asnt-level-iii-ndt-certification-courses.html",
+    "description": "Advanced preparation for NDT technical responsibility and method oversight. Request a project-specific scope from Inspax.",
+    "image": "assets/images/asnt-level-iii-ndt-certification-courses.svg"
+  },
+  {
+    "id": "asnt-level-ii-ndt-certification-courses",
+    "name": "ASNT Level II NDT Certification Courses",
+    "category": "Technical Training",
+    "url": "asnt-level-ii-ndt-certification-courses.html",
+    "description": "Method-specific training in examination setup, interpretation and reporting. Request a project-specific scope from Inspax.",
+    "image": "assets/images/asnt-level-ii-ndt-certification-courses.svg"
+  },
+  {
+    "id": "in-house-asnt-ndt-refresher-training",
+    "name": "In-House ASNT/NDT Refresher Training",
+    "category": "Technical Training",
+    "url": "in-house-asnt-ndt-refresher-training.html",
+    "description": "Targeted revision of NDT knowledge and practical skills for existing personnel. Request a project-specific scope from Inspax.",
+    "image": "assets/images/in-house-asnt-ndt-refresher-training.svg"
+  },
+  {
+    "id": "training-coordinator-on-site",
+    "name": "Training Coordinator (On-Site)",
+    "category": "Technical Training",
+    "url": "training-coordinator-on-site.html",
+    "description": "Coordination of site training schedules, records and participant logistics. Request a project-specific scope from Inspax.",
+    "image": "assets/images/training-coordinator-on-site.svg"
+  },
+  {
+    "id": "shock-impact-testing-mechanical-resilience",
+    "name": "Shock/Impact Testing (Mechanical Resilience)",
+    "category": "Material & Product Testing",
+    "url": "shock-impact-testing-mechanical-resilience.html",
+    "description": "Evaluation of product response to specified mechanical shock or impact conditions. Request a project-specific scope from Inspax.",
+    "image": "assets/images/shock-impact-testing-mechanical-resilience.svg"
+  },
+  {
+    "id": "x-ray-inspection-portable-equipment",
+    "name": "X-Ray Inspection (Portable Equipment)",
+    "category": "Non-Destructive Testing",
+    "url": "x-ray-inspection-portable-equipment.html",
+    "description": "Radiographic examination of suitable components using portable X-ray equipment subject to regulatory authorization. Request a project-specific scope from Inspax.",
+    "image": "assets/images/x-ray-inspection-portable-equipment.svg"
+  },
+  {
+    "id": "wps-pqr-preparation-support-services",
+    "name": "WPS/PQR Preparation Support Services",
+    "category": "Structural & Asset Integrity",
+    "url": "wps-pqr-preparation-support-services.html",
+    "description": "Documentation support for welding procedure specifications and procedure qualification records. Request a project-specific scope from Inspax.",
+    "image": "assets/images/wps-pqr-preparation-support-services.svg"
+  },
+  {
+    "id": "structural-steel-inspection-weld-and-connection-quality",
+    "name": "Structural Steel Inspection (Weld and Connection Quality)",
+    "category": "Structural & Asset Integrity",
+    "url": "structural-steel-inspection-weld-and-connection-quality.html",
+    "description": "Assess fabricated steel members and connections against approved drawings, including weld appearance, bolting and dimensional conformity. Request a project-specific quotation from Inspax.",
+    "image": "assets/images/structural-steel-inspection-weld-and-connection-quality.svg"
+  },
+  {
+    "id": "rebound-hammer-testing-in-situ-concrete-strength",
+    "name": "Rebound Hammer Testing (In-Situ Concrete Strength)",
+    "category": "Structural & Asset Integrity",
+    "url": "rebound-hammer-testing-in-situ-concrete-strength.html",
+    "description": "Assess surface hardness and relative uniformity of hardened concrete using rebound numbers. Request a project-specific quotation from Inspax.",
+    "image": "assets/images/rebound-hammer-testing-in-situ-concrete-strength.svg"
+  },
+  {
+    "id": "welded-connection-qa-fit-up-and-gap-inspection",
+    "name": "Welded Connection QA (Fit-up and Gap Inspection)",
+    "category": "Structural & Asset Integrity",
+    "url": "welded-connection-qa-fit-up-and-gap-inspection.html",
+    "description": "Check joint preparation before welding, including alignment, root opening and bevel geometry against the approved welding procedure. Request a project-specific quotation from Inspax.",
+    "image": "assets/images/welded-connection-qa-fit-up-and-gap-inspection.svg"
+  },
+  {
+    "id": "weld-inspection-structural-steelwork",
+    "name": "Weld Inspection (Structural Steelwork)",
+    "category": "Non-Destructive Testing",
+    "url": "weld-inspection-structural-steelwork.html",
+    "description": "Examine completed structural welds for visible discontinuities and specified quality requirements; supplementary NDT may be required by the contract. Request a project-specific quotation from Inspax.",
+    "image": "assets/images/weld-inspection-structural-steelwork.svg"
+  },
+  {
+    "id": "prototype-validation-and-testing-new-product-certification",
+    "name": "Prototype Validation and Testing (New Product Certification)",
+    "category": "Material & Product Testing",
+    "url": "prototype-validation-and-testing-new-product-certification.html",
+    "description": "Evaluate prototype performance against defined design requirements and intended use. Request a project-specific quotation from Inspax.",
+    "image": "assets/images/prototype-validation-and-testing-new-product-certification.svg"
+  },
+  {
+    "id": "acoustic-emission-monitoring-ae-real-time-defect-detection",
+    "name": "Acoustic Emission Monitoring (AE) Real-Time Defect Detection",
+    "category": "Non-Destructive Testing",
+    "url": "acoustic-emission-monitoring-ae-real-time-defect-detection.html",
+    "description": "Monitor transient elastic waves emitted by active material damage under suitable loading. Request a project-specific quotation from Inspax.",
+    "image": "assets/images/acoustic-emission-monitoring-ae-real-time-defect-detection.svg"
+  },
+  {
+    "id": "hardness-testing-portable-leeb-rebound",
+    "name": "Hardness Testing (Portable) Leeb Rebound",
+    "category": "Material & Product Testing",
+    "url": "hardness-testing-portable-leeb-rebound.html",
+    "description": "Evaluate metallic material hardness using the rebound velocity of an impact body. Request a project-specific quotation from Inspax.",
+    "image": "assets/images/hardness-testing-portable-leeb-rebound.svg"
+  },
+  {
+    "id": "ultrasonic-contact-hardness-testing-portable",
+    "name": "Ultrasonic Contact Hardness Testing (Portable)",
+    "category": "Material & Product Testing",
+    "url": "ultrasonic-contact-hardness-testing-portable.html",
+    "description": "Use ultrasonic contact impedance (UCI) to estimate hardness from the frequency shift of a loaded indenter in contact with metal. Request a project-specific quotation from Inspax.",
+    "image": "assets/images/ultrasonic-contact-hardness-testing-portable.svg"
+  },
+  {
+    "id": "environmental-testing-noise-air-quality-light",
+    "name": "Environmental Testing (Noise, Air Quality, Light)",
+    "category": "Material & Product Testing",
+    "url": "environmental-testing-noise-air-quality-light.html",
+    "description": "Characterize workplace noise, airborne contaminants and illumination against the agreed occupational or environmental assessment scope. Request a project-specific quotation from Inspax.",
+    "image": "assets/images/environmental-testing-noise-air-quality-light.svg"
+  },
+  {
+    "id": "safety-officer-site-compliance",
+    "name": "Safety Officer (Site Compliance)",
+    "category": "Structural & Asset Integrity",
+    "url": "safety-officer-site-compliance.html",
+    "description": "Support site safety coordination, observation reporting and verification of agreed controls without replacing the employer's statutory duties. Request a project-specific quotation from Inspax.",
+    "image": "assets/images/safety-officer-site-compliance.svg"
+  },
+  {
+    "id": "barkhausen-noise-testing-bnt-microstructure",
+    "name": "Barkhausen Noise Testing (BNT) Microstructure",
+    "category": "Non-Destructive Testing",
+    "url": "barkhausen-noise-testing-bnt-microstructure.html",
+    "description": "Evaluate magnetic response variations in ferromagnetic materials associated with residual stress and microstructural changes, using application-specific calibration. Request a project-specific quotation from Inspax.",
+    "image": "assets/images/barkhausen-noise-testing-bnt-microstructure.svg"
+  },
+  {
+    "id": "time-of-flight-diffraction-tofd-defect-sizing",
+    "name": "Time-of-Flight Diffraction (TOFD) Defect Sizing",
+    "category": "Non-Destructive Testing",
+    "url": "time-of-flight-diffraction-tofd-defect-sizing.html",
+    "description": "Use ultrasonic diffraction signals from flaw extremities to locate and estimate through-wall dimensions of discontinuities in suitable weld geometries. Request a project-specific quotation from Inspax.",
+    "image": "assets/images/time-of-flight-diffraction-tofd-defect-sizing.svg"
+  },
+  {
+    "id": "occupational-safety-and-regulatory-compliance-training",
+    "name": "Occupational Safety and Regulatory Compliance Training",
+    "category": "Technical Training",
+    "url": "occupational-safety-and-regulatory-compliance-training.html",
+    "description": "Provide scope-based learning on workplace hazard recognition, risk controls, reporting and regulatory responsibilities. Request a project-specific quotation from Inspax.",
+    "image": "assets/images/occupational-safety-and-regulatory-compliance-training.svg"
+  },
+  {
+    "id": "performance-testing-mechanical-electrical",
+    "name": "Performance Testing (Mechanical/Electrical)",
+    "category": "Material & Product Testing",
+    "url": "performance-testing-mechanical-electrical.html",
+    "description": "Evaluate equipment or product performance against agreed functional requirements under defined operating conditions. Request a project-specific quotation from Inspax.",
+    "image": "assets/images/performance-testing-mechanical-electrical.svg"
+  },
+  {
+    "id": "shear-wave-testing-subsurface-defects",
+    "name": "Shear Wave Testing (Subsurface Defects)",
+    "category": "Non-Destructive Testing",
+    "url": "shear-wave-testing-subsurface-defects.html",
+    "description": "Use angled ultrasonic shear waves to examine suitable metallic components and welds for internal discontinuities. Request a project-specific quotation from Inspax.",
+    "image": "assets/images/shear-wave-testing-subsurface-defects.svg"
+  },
+  {
+    "id": "in-process-qc-manufacturing-workflow-audits",
+    "name": "In-Process QC (Manufacturing Workflow Audits)",
+    "category": "Structural & Asset Integrity",
+    "url": "in-process-qc-manufacturing-workflow-audits.html",
+    "description": "Review manufacturing operations at agreed inspection points to identify departures from drawings, process instructions and quality plans. Request a project-specific quotation from Inspax.",
+    "image": "assets/images/in-process-qc-manufacturing-workflow-audits.svg"
+  },
+  {
+    "id": "punch-list-closure-verification-project-defect-checklist",
+    "name": "Punch List Closure Verification (Project Defect Checklist)",
+    "category": "Structural & Asset Integrity",
+    "url": "punch-list-closure-verification-project-defect-checklist.html",
+    "description": "Verify that outstanding construction or commissioning defects have been addressed against the agreed punch list. Request a project-specific quotation from Inspax.",
+    "image": "assets/images/punch-list-closure-verification-project-defect-checklist.svg"
+  },
+  {
+    "id": "final-handover-documents-preparation-support-services",
+    "name": "Final Handover Documents Preparation Support Services",
+    "category": "Structural & Asset Integrity",
+    "url": "final-handover-documents-preparation-support-services.html",
+    "description": "Organize project completion records into a controlled handover package for owner review. Request a project-specific quotation from Inspax.",
+    "image": "assets/images/final-handover-documents-preparation-support-services.svg"
+  },
+  {
+    "id": "qa-qc-dossier-preparation-support-services",
+    "name": "QA/QC Dossier Preparation Support Services",
+    "category": "Structural & Asset Integrity",
+    "url": "qa-qc-dossier-preparation-support-services.html",
+    "description": "Compile traceable quality records linking materials, inspections and test results to project components. Request a project-specific quotation from Inspax.",
+    "image": "assets/images/qa-qc-dossier-preparation-support-services.svg"
+  },
+  {
+    "id": "project-planning-and-execution-team",
+    "name": "Project Planning And Execution Team",
+    "category": "Structural & Asset Integrity",
+    "url": "project-planning-and-execution-team.html",
+    "description": "Support coordination of project activities, inspection interfaces and progress reporting against agreed milestones. Request a project-specific quotation from Inspax.",
+    "image": "assets/images/project-planning-and-execution-team.svg"
+  },
+  {
+    "id": "tpi-supervisor-inspector-asnt-level-iii",
+    "name": "TPI Supervisor / Inspector (ASNT Level III)",
+    "category": "Non-Destructive Testing",
+    "url": "tpi-supervisor-inspector-asnt-level-iii.html",
+    "description": "Coordinate third-party inspection activities and technical oversight of NDT procedures where the agreed personnel qualifications permit. Request a project-specific quotation from Inspax.",
+    "image": "assets/images/tpi-supervisor-inspector-asnt-level-iii.svg"
+  },
+  {
+    "id": "compliance-officer-regulatory",
+    "name": "Compliance Officer (Regulatory)",
+    "category": "Structural & Asset Integrity",
+    "url": "compliance-officer-regulatory.html",
+    "description": "Support identification and tracking of applicable regulatory obligations and documentary evidence for a defined project. Request a project-specific quotation from Inspax.",
+    "image": "assets/images/compliance-officer-regulatory.svg"
+  },
+  {
+    "id": "building-code-compliance-testing",
+    "name": "Building Code Compliance Testing",
+    "category": "Structural & Asset Integrity",
+    "url": "building-code-compliance-testing.html",
+    "description": "Assess selected building elements against applicable code provisions and approved project documents. Request a project-specific quotation from Inspax.",
+    "image": "assets/images/building-code-compliance-testing.svg"
+  },
+  {
+    "id": "pile-integrity-testing-pit-sonic",
+    "name": "Pile Integrity Testing (PIT) Sonic",
+    "category": "Non-Destructive Testing",
+    "url": "pile-integrity-testing-pit-sonic.html",
+    "description": "Use low-strain stress-wave measurements to assess possible changes in pile impedance and continuity. Request a project-specific quotation from Inspax.",
+    "image": "assets/images/pile-integrity-testing-pit-sonic.svg"
+  },
+  {
+    "id": "mass-spectrometry-helium-leak-testing",
+    "name": "Mass Spectrometry Helium Leak Testing",
+    "category": "Material & Product Testing",
+    "url": "mass-spectrometry-helium-leak-testing.html",
+    "description": "Use helium tracer gas and mass spectrometric detection to assess leakage in suitable assemblies. Request a project-specific quotation from Inspax.",
+    "image": "assets/images/mass-spectrometry-helium-leak-testing.svg"
+  },
+  {
+    "id": "vibratory-testing-modal-analysis",
+    "name": "Vibratory Testing / Modal Analysis",
+    "category": "Material & Product Testing",
+    "url": "vibratory-testing-modal-analysis.html",
+    "description": "Assess dynamic response and modal characteristics of structures or components under controlled excitation. Request a project-specific quotation from Inspax.",
+    "image": "assets/images/vibratory-testing-modal-analysis.svg"
+  },
+  {
+    "id": "half-cell-potential-testing-corrosion-monitoring",
+    "name": "Half Cell Potential Testing (Corrosion Monitoring)",
+    "category": "Non-Destructive Testing",
+    "url": "half-cell-potential-testing-corrosion-monitoring.html",
+    "description": "Map electrical potentials of reinforcing steel to assess relative likelihood of active corrosion in suitable concrete structures. Request a project-specific quotation from Inspax.",
+    "image": "assets/images/half-cell-potential-testing-corrosion-monitoring.svg"
+  },
+  {
+    "id": "3d-laser-scanning-lidar-dimensional-accuracy",
+    "name": "3D Laser Scanning (Lidar) Dimensional Accuracy",
+    "category": "Structural & Asset Integrity",
+    "url": "3d-laser-scanning-lidar-dimensional-accuracy.html",
+    "description": "Capture spatial measurements using laser scanning to document geometry and compare accessible surfaces with design references. Request a project-specific quotation from Inspax.",
+    "image": "assets/images/3d-laser-scanning-lidar-dimensional-accuracy.svg"
+  },
+  {
+    "id": "photogrammetry-and-3d-modeling",
+    "name": "Photogrammetry And 3D Modeling",
+    "category": "Structural & Asset Integrity",
+    "url": "photogrammetry-and-3d-modeling.html",
+    "description": "Reconstruct visible geometry from overlapping photographs for documentation and agreed dimensional assessment. Request a project-specific quotation from Inspax.",
+    "image": "assets/images/photogrammetry-and-3d-modeling.svg"
+  },
+  {
+    "id": "magnetic-particle-testing-mpt",
+    "name": "Magnetic Particle Testing (MPT)",
+    "category": "Non-Destructive Testing",
+    "url": "magnetic-particle-testing-mpt.html",
+    "description": "Detect surface and near-surface discontinuities in suitable ferromagnetic materials using magnetic particle examination. Request a project-specific quotation from Inspax.",
+    "image": "assets/images/magnetic-particle-testing-mpt.svg"
+  },
+  {
+    "id": "eddy-current-array-testing-eca",
+    "name": "Eddy Current Array Testing (ECA)",
+    "category": "Non-Destructive Testing",
+    "url": "eddy-current-array-testing-eca.html",
+    "description": "Arrays of electromagnetic probes scan conductive surfaces for discontinuities and produce spatial indication maps.",
+    "image": "assets/images/eddy-current-array-testing-eca.svg"
+  },
+  {
+    "id": "liquid-penetrant-testing-dpt",
+    "name": "Liquid Penetrant Testing (DPT)",
+    "category": "Non-Destructive Testing",
+    "url": "liquid-penetrant-testing-dpt.html",
+    "description": "Penetrant examination reveals surface-breaking discontinuities on suitable nonporous materials.",
+    "image": "assets/images/liquid-penetrant-testing-dpt.svg"
+  },
+  {
+    "id": "eddy-current-testing-ect",
+    "name": "Eddy Current Testing (ECT)",
+    "category": "Non-Destructive Testing",
+    "url": "eddy-current-testing-ect.html",
+    "description": "Electromagnetic induction detects changes in conductive materials associated with discontinuities or material properties.",
+    "image": "assets/images/eddy-current-testing-ect.svg"
+  },
+  {
+    "id": "phased-array-ut-paut-complex-geometry",
+    "name": "Phased Array UT (PAUT) Complex Geometry",
+    "category": "Non-Destructive Testing",
+    "url": "phased-array-ut-paut-complex-geometry.html",
+    "description": "Electronically controlled ultrasonic arrays steer and focus beams to examine selected volumes and complex weld geometries.",
+    "image": "assets/images/phased-array-ut-paut-complex-geometry.svg"
+  },
+  {
+    "id": "ultrasonic-testing-ut-flaw-detection",
+    "name": "Ultrasonic Testing (UT) Flaw Detection",
+    "category": "Non-Destructive Testing",
+    "url": "ultrasonic-testing-ut-flaw-detection.html",
+    "description": "Ultrasonic pulse reflections can reveal internal discontinuities in suitable materials.",
+    "image": "assets/images/ultrasonic-testing-ut-flaw-detection.svg"
+  },
+  {
+    "id": "immersion-testing-ut-high-frequency",
+    "name": "Immersion Testing (UT) High Frequency",
+    "category": "Non-Destructive Testing",
+    "url": "immersion-testing-ut-high-frequency.html",
+    "description": "Water-coupled ultrasonic examination provides controlled coupling for suitable components and automated scanning.",
+    "image": "assets/images/immersion-testing-ut-high-frequency.svg"
+  },
+  {
+    "id": "long-range-ultrasonic-testing-lrut",
+    "name": "Long Range Ultrasonic Testing (LRUT)",
+    "category": "Non-Destructive Testing",
+    "url": "long-range-ultrasonic-testing-lrut.html",
+    "description": "Guided ultrasonic waves screen pipe lengths for changes in cross-section that may warrant local examination.",
+    "image": "assets/images/long-range-ultrasonic-testing-lrut.svg"
+  },
+  {
+    "id": "functional-testing-components",
+    "name": "Functional Testing (Components)",
+    "category": "Material & Product Testing",
+    "url": "functional-testing-components.html",
+    "description": "Component-level functional checks assess whether specified operations and interfaces behave as intended.",
+    "image": "assets/images/functional-testing-components.svg"
+  },
+  {
+    "id": "reliability-testing-mtbf-mttf",
+    "name": "Reliability Testing (MTBF/MTTF)",
+    "category": "Material & Product Testing",
+    "url": "reliability-testing-mtbf-mttf.html",
+    "description": "Reliability evaluation uses defined operating conditions and failure data to estimate performance over time.",
+    "image": "assets/images/reliability-testing-mtbf-mttf.svg"
+  },
+  {
+    "id": "electrical-safety-testing-equipment",
+    "name": "Electrical Safety Testing (Equipment)",
+    "category": "Material & Product Testing",
+    "url": "electrical-safety-testing-equipment.html",
+    "description": "Equipment-level electrical safety checks evaluate relevant protective measures against the applicable product requirements.",
+    "image": "assets/images/electrical-safety-testing-equipment.svg"
+  },
+  {
+    "id": "material-traceability-verification-batch-lot-documentation",
+    "name": "Material Traceability Verification (Batch/Lot Documentation)",
+    "category": "Material & Product Testing",
+    "url": "material-traceability-verification-batch-lot-documentation.html",
+    "description": "Traceability review connects material identification to purchase records, certificates and batch or heat documentation.",
+    "image": "assets/images/material-traceability-verification-batch-lot-documentation.svg"
+  },
+  {
+    "id": "hardness-testing-structural-steel",
+    "name": "Hardness Testing (Structural Steel)",
+    "category": "Material & Product Testing",
+    "url": "hardness-testing-structural-steel.html",
+    "description": "Hardness assessment of structural steel provides localized measurements for comparison with agreed requirements.",
+    "image": "assets/images/hardness-testing-structural-steel.svg"
+  },
+  {
+    "id": "load-testing-bridges-and-buildings",
+    "name": "Load Testing (Bridges and Buildings)",
+    "category": "Structural & Asset Integrity",
+    "url": "load-testing-bridges-and-buildings.html",
+    "description": "Engineered load testing evaluates structural response under a defined loading plan and monitoring regime.",
+    "image": "assets/images/load-testing-bridges-and-buildings.svg"
+  },
+  {
+    "id": "cover-meter-testing-concrete-cover-thickness",
+    "name": "Cover Meter Testing (Concrete Cover Thickness)",
+    "category": "Structural & Asset Integrity",
+    "url": "cover-meter-testing-concrete-cover-thickness.html",
+    "description": "Electromagnetic cover measurement estimates reinforcement location and concrete cover in suitable reinforced concrete.",
+    "image": "assets/images/cover-meter-testing-concrete-cover-thickness.svg"
+  },
+  {
+    "id": "foundation-assessment-pile-integrity-and-settlement",
+    "name": "Foundation Assessment (Pile Integrity and Settlement)",
+    "category": "Structural & Asset Integrity",
+    "url": "foundation-assessment-pile-integrity-and-settlement.html",
+    "description": "Foundation assessment combines records, condition observations and suitable integrity or movement measurements to support engineering review.",
+    "image": "assets/images/foundation-assessment-pile-integrity-and-settlement.svg"
+  },
+  {
+    "id": "ultrasonic-pulse-velocity-upv-testing-concrete-homogeneity",
+    "name": "Ultrasonic Pulse Velocity (UPV) Testing (Concrete Homogeneity)",
+    "category": "Structural & Asset Integrity",
+    "url": "ultrasonic-pulse-velocity-upv-testing-concrete-homogeneity.html",
+    "description": "Measures ultrasonic transit time over a known concrete path to assess relative uniformity and identify areas needing investigation.",
+    "image": "assets/images/ultrasonic-pulse-velocity-upv-testing-concrete-homogeneity.svg"
+  },
+  {
+    "id": "civil-structure-integrity-assessment-buildings-infrastructure",
+    "name": "Civil Structure Integrity Assessment (Buildings, Infrastructure)",
+    "category": "Structural & Asset Integrity",
+    "url": "civil-structure-integrity-assessment-buildings-infrastructure.html",
+    "description": "Combines condition surveys, records and targeted investigations to inform structural engineering review.",
+    "image": "assets/images/civil-structure-integrity-assessment-buildings-infrastructure.svg"
+  },
+  {
+    "id": "corrosion-coupon-analysis-material-loss-quantification",
+    "name": "Corrosion Coupon Analysis (Material Loss Quantification)",
+    "category": "Material & Product Testing",
+    "url": "corrosion-coupon-analysis-material-loss-quantification.html",
+    "description": "Evaluates exposed metal coupons to estimate average material loss over a documented exposure period.",
+    "image": "assets/images/corrosion-coupon-analysis-material-loss-quantification.svg"
+  },
+  {
+    "id": "bearing-condition-assessment-vibration-and-temperature",
+    "name": "Bearing Condition Assessment (Vibration and Temperature)",
+    "category": "Structural & Asset Integrity",
+    "url": "bearing-condition-assessment-vibration-and-temperature.html",
+    "description": "Reviews bearing vibration and temperature trends in operating context to identify potential deterioration.",
+    "image": "assets/images/bearing-condition-assessment-vibration-and-temperature.svg"
+  },
+  {
+    "id": "rope-and-cable-ndt-magnetic-testing",
+    "name": "Rope And Cable NDT (Magnetic Testing)",
+    "category": "Non-Destructive Testing",
+    "url": "rope-and-cable-ndt-magnetic-testing.html",
+    "description": "Magnetic examination of suitable ferromagnetic wire ropes can indicate local flaws and loss of metallic area.",
+    "image": "assets/images/rope-and-cable-ndt-magnetic-testing.svg"
+  },
+  {
+    "id": "occupational-health-and-safety-audit",
+    "name": "Occupational Health And Safety Audit",
+    "category": "Structural & Asset Integrity",
+    "url": "occupational-health-and-safety-audit.html",
+    "description": "Reviews workplace safety management arrangements and evidence against agreed requirements.",
+    "image": "assets/images/occupational-health-and-safety-audit.svg"
+  },
+  {
+    "id": "quality-assurance-qa-engineer",
+    "name": "Quality Assurance (QA) Engineer",
+    "category": "Structural & Asset Integrity",
+    "url": "quality-assurance-qa-engineer.html",
+    "description": "Project QA support focuses on quality planning, process controls and documented verification of requirements.",
+    "image": "assets/images/quality-assurance-qa-engineer.svg"
+  },
+  {
+    "id": "ultrasonic-attenuation-testing-grain-size",
+    "name": "Ultrasonic Attenuation Testing (Grain Size)",
+    "category": "Non-Destructive Testing",
+    "url": "ultrasonic-attenuation-testing-grain-size.html",
+    "description": "Examines ultrasonic signal loss under controlled conditions to investigate material microstructure effects.",
+    "image": "assets/images/ultrasonic-attenuation-testing-grain-size.svg"
+  },
+  {
+    "id": "boiler-inspection-and-testing-power-plants",
+    "name": "Boiler Inspection and Testing (Power Plants)",
+    "category": "Structural & Asset Integrity",
+    "url": "boiler-inspection-and-testing-power-plants.html",
+    "description": "Reviews boiler pressure-part condition and inspection records to support maintenance and statutory review.",
+    "image": "assets/images/boiler-inspection-and-testing-power-plants.svg"
+  },
+  {
+    "id": "resonance-testing-sonic-material-properties",
+    "name": "Resonance Testing (Sonic) (Material Properties)",
+    "category": "Material & Product Testing",
+    "url": "resonance-testing-sonic-material-properties.html",
+    "description": "Measures resonant response of suitable specimens to evaluate dynamic elastic properties or comparative changes.",
+    "image": "assets/images/resonance-testing-sonic-material-properties.svg"
+  },
+  {
+    "id": "surface-wave-rayleigh-wave-testing",
+    "name": "Surface Wave (Rayleigh Wave) Testing",
+    "category": "Non-Destructive Testing",
+    "url": "surface-wave-rayleigh-wave-testing.html",
+    "description": "Uses surface-propagating elastic waves to investigate near-surface material behavior or discontinuities.",
+    "image": "assets/images/surface-wave-rayleigh-wave-testing.svg"
+  },
+  {
+    "id": "ndt-technician-specialist-backup-surge",
+    "name": "NDT Technician Specialist (Backup/Surge)",
+    "category": "Technical Training",
+    "url": "ndt-technician-specialist-backup-surge.html",
+    "description": "Provides a framework for requesting temporary NDT personnel support matched to project methods and workload.",
+    "image": "assets/images/ndt-technician-specialist-backup-surge.svg"
+  },
+  {
+    "id": "electrical-conductivity-testing",
+    "name": "Electrical Conductivity Testing",
+    "category": "Material & Product Testing",
+    "url": "electrical-conductivity-testing.html",
+    "description": "Measures electrical conductivity of suitable materials to support comparative material identification or condition evaluation.",
+    "image": "assets/images/electrical-conductivity-testing.svg"
+  },
+  {
+    "id": "qap-preparation-support-services",
+    "name": "QAP Preparation Support Services",
+    "category": "Structural & Asset Integrity",
+    "url": "qap-preparation-support-services.html",
+    "description": "Supports preparation of quality assurance plans defining responsibilities, verification activities and records.",
+    "image": "assets/images/qap-preparation-support-services.svg"
+  },
+  {
+    "id": "safety-certification-verification-railings-guards",
+    "name": "Safety Certification Verification (Railings, guards)",
+    "category": "Structural & Asset Integrity",
+    "url": "safety-certification-verification-railings-guards.html",
+    "description": "Reviews safety barrier documentation and physical condition against agreed design and installation requirements.",
+    "image": "assets/images/safety-certification-verification-railings-guards.svg"
+  },
+  {
+    "id": "deflection-testing-beams-and-slabs",
+    "name": "Deflection Testing (Beams and Slabs)",
+    "category": "Structural & Asset Integrity",
+    "url": "deflection-testing-beams-and-slabs.html",
+    "description": "Measures displacement of beams and slabs under agreed loading conditions to assess serviceability.",
+    "image": "assets/images/deflection-testing-beams-and-slabs.svg"
+  },
+  {
+    "id": "lamb-wave-testing-plate-thickness",
+    "name": "Lamb Wave Testing (Plate Thickness)",
+    "category": "Non-Destructive Testing",
+    "url": "lamb-wave-testing-plate-thickness.html",
+    "description": "Uses guided Lamb waves in plate-like materials to investigate thickness-related changes and discontinuities.",
+    "image": "assets/images/lamb-wave-testing-plate-thickness.svg"
+  },
+  {
+    "id": "material-composition-testing-steel-grade-concrete",
+    "name": "Material Composition Testing (Steel Grade, Concrete)",
+    "category": "Material & Product Testing",
+    "url": "material-composition-testing-steel-grade-concrete.html",
+    "description": "Evaluates material composition or constituent properties against specified steel grades or concrete requirements using appropriate methods.",
+    "image": "assets/images/material-composition-testing-steel-grade-concrete.svg"
+  },
+  {
+    "id": "subsea-pipeline-inspection-rov-based",
+    "name": "Subsea Pipeline Inspection (ROV-Based)",
+    "category": "Structural & Asset Integrity",
+    "url": "subsea-pipeline-inspection-rov-based.html",
+    "description": "Reviews subsea pipeline condition using remotely operated vehicle survey evidence and suitable inspection sensors.",
+    "image": "assets/images/subsea-pipeline-inspection-rov-based.svg"
+  },
+  {
+    "id": "reactor-and-heat-exchanger-inspection",
+    "name": "Reactor and Heat Exchanger Inspection",
+    "category": "Structural & Asset Integrity",
+    "url": "reactor-and-heat-exchanger-inspection.html",
+    "description": "Assesses accessible reactor and heat exchanger components for degradation, leakage indicators and maintenance needs.",
+    "image": "assets/images/reactor-and-heat-exchanger-inspection.svg"
+  },
+  {
+    "id": "coke-chamber-inspection-refineries",
+    "name": "Coke Chamber Inspection (Refineries)",
+    "category": "Structural & Asset Integrity",
+    "url": "coke-chamber-inspection-refineries.html",
+    "description": "Examines coke chamber or coke drum condition in refinery service, focusing on evidence of cyclic damage and deformation.",
+    "image": "assets/images/coke-chamber-inspection-refineries.svg"
+  },
+  {
+    "id": "transformer-inspection-and-oil-testing-power-t-and-d",
+    "name": "Transformer Inspection and Oil Testing (Power T and D)",
+    "category": "Material & Product Testing",
+    "url": "transformer-inspection-and-oil-testing-power-t-and-d.html",
+    "description": "Reviews transformer condition and insulating oil test results to support maintenance decisions.",
+    "image": "assets/images/transformer-inspection-and-oil-testing-power-t-and-d.svg"
+  },
+  {
+    "id": "welds-radiographic-testing-rt",
+    "name": "Welds Radiographic Testing (RT)",
+    "category": "Non-Destructive Testing",
+    "url": "welds-radiographic-testing-rt.html",
+    "description": "Evaluates welds using radiographic testing to reveal suitable internal discontinuities under a qualified technique.",
+    "image": "assets/images/welds-radiographic-testing-rt.svg"
+  },
+  {
+    "id": "thickness-mapping-ut-corrosion-profiling-service",
+    "name": "Thickness Mapping (UT) Corrosion Profiling Service",
+    "category": "Non-Destructive Testing",
+    "url": "thickness-mapping-ut-corrosion-profiling-service.html",
+    "description": "Maps ultrasonic wall thickness readings across defined grids to characterize corrosion or erosion patterns.",
+    "image": "assets/images/thickness-mapping-ut-corrosion-profiling-service.svg"
+  },
+  {
+    "id": "magnetic-flux-leakage-mfl-pipeline-corrosion",
+    "name": "Magnetic Flux Leakage (MFL) Pipeline Corrosion",
+    "category": "Non-Destructive Testing",
+    "url": "magnetic-flux-leakage-mfl-pipeline-corrosion.html",
+    "description": "Uses magnetic flux leakage inspection data to identify potential metal loss in ferromagnetic pipelines.",
+    "image": "assets/images/magnetic-flux-leakage-mfl-pipeline-corrosion.svg"
+  },
+  {
+    "id": "tank-bottom-inspection-floor-plate-corrosion",
+    "name": "Tank Bottom Inspection (Floor Plate Corrosion)",
+    "category": "Structural & Asset Integrity",
+    "url": "tank-bottom-inspection-floor-plate-corrosion.html",
+    "description": "Assesses storage tank floor plates for corrosion and other degradation using agreed inspection methods.",
+    "image": "assets/images/tank-bottom-inspection-floor-plate-corrosion.svg"
+  },
+  {
+    "id": "field-expeditor-manufacturing-construction",
+    "name": "Field Expeditor (Manufacturing/Construction)",
+    "category": "Structural & Asset Integrity",
+    "url": "field-expeditor-manufacturing-construction.html",
+    "description": "Supports manufacturing and construction schedules through independent tracking of supplier milestones and outstanding actions.",
+    "image": "assets/images/field-expeditor-manufacturing-construction.svg"
+  },
+  {
+    "id": "noise-emission-and-vibration-verification",
+    "name": "Noise Emission and Vibration Verification",
+    "category": "Material & Product Testing",
+    "url": "noise-emission-and-vibration-verification.html",
+    "description": "Verifies equipment noise emissions and vibration against agreed operating conditions and acceptance requirements.",
+    "image": "assets/images/noise-emission-and-vibration-verification.svg"
+  },
+  {
+    "id": "energy-efficiency-rating-eer-cop",
+    "name": "Energy Efficiency Rating (EER/COP)",
+    "category": "Material & Product Testing",
+    "url": "energy-efficiency-rating-eer-cop.html",
+    "description": "Evaluates cooling or heating equipment efficiency using energy efficiency ratio or coefficient of performance under defined conditions.",
+    "image": "assets/images/energy-efficiency-rating-eer-cop.svg"
+  },
+  {
+    "id": "humidity-testing-moisture-absorption",
+    "name": "Humidity Testing (Moisture Absorption)",
+    "category": "Material & Product Testing",
+    "url": "humidity-testing-moisture-absorption.html",
+    "description": "Evaluates material moisture absorption or response to controlled humidity exposure according to the agreed test purpose.",
+    "image": "assets/images/humidity-testing-moisture-absorption.svg"
+  },
+  {
+    "id": "tpi-site-coordinator-report-writer",
+    "name": "TPI Site Coordinator / Report Writer",
+    "category": "Structural & Asset Integrity",
+    "url": "tpi-site-coordinator-report-writer.html",
+    "description": "Coordinates inspection visits, witness points and reporting so project stakeholders can track inspection status and unresolved findings.",
+    "image": "assets/images/tpi-site-coordinator-report-writer.svg"
+  },
+  {
+    "id": "ground-stability-assessment-soil-bearing",
+    "name": "Ground Stability Assessment (Soil Bearing)",
+    "category": "Structural & Asset Integrity",
+    "url": "ground-stability-assessment-soil-bearing.html",
+    "description": "Reviews ground conditions and geotechnical evidence to assess bearing and settlement concerns before construction or asset changes.",
+    "image": "assets/images/ground-stability-assessment-soil-bearing.svg"
+  },
+  {
+    "id": "salt-spray-testing-corrosion-resistance",
+    "name": "Salt Spray Testing (Corrosion Resistance)",
+    "category": "Material & Product Testing",
+    "url": "salt-spray-testing-corrosion-resistance.html",
+    "description": "Evaluates coating or material response to controlled salt fog exposure for comparative corrosion resistance assessment.",
+    "image": "assets/images/salt-spray-testing-corrosion-resistance.svg"
+  },
+  {
+    "id": "rebar-assessment-and-corrosion-rust-analysis",
+    "name": "Rebar Assessment and Corrosion (Rust Analysis)",
+    "category": "Structural & Asset Integrity",
+    "url": "rebar-assessment-and-corrosion-rust-analysis.html",
+    "description": "Assesses reinforcement corrosion indicators, visible rust and possible section loss to inform concrete repair planning.",
+    "image": "assets/images/rebar-assessment-and-corrosion-rust-analysis.svg"
+  },
+  {
+    "id": "electrical-system-inspection-buildings-industrial",
+    "name": "Electrical System Inspection (Buildings, Industrial)",
+    "category": "Structural & Asset Integrity",
+    "url": "electrical-system-inspection-buildings-industrial.html",
+    "description": "Reviews installed electrical systems for condition, documentation and safety-related deficiencies within an agreed inspection scope.",
+    "image": "assets/images/electrical-system-inspection-buildings-industrial.svg"
+  },
+  {
+    "id": "underwater-inspection-submerged-structures",
+    "name": "Underwater Inspection (Submerged Structures)",
+    "category": "Structural & Asset Integrity",
+    "url": "underwater-inspection-submerged-structures.html",
+    "description": "Assesses submerged structural elements for visible deterioration, damage and changes using suitable underwater inspection methods.",
+    "image": "assets/images/underwater-inspection-submerged-structures.svg"
+  },
+  {
+    "id": "roof-facade-inspection-membrane-sealant",
+    "name": "Roof & Facade Inspection (Membrane, Sealant)",
+    "category": "Structural & Asset Integrity",
+    "url": "roof-facade-inspection-membrane-sealant.html",
+    "description": "Reviews roof and facade assemblies for membrane defects, sealant deterioration and potential moisture entry paths.",
+    "image": "assets/images/roof-facade-inspection-membrane-sealant.svg"
+  },
+  {
+    "id": "vibration-analysis-structures",
+    "name": "Vibration Analysis (Structures)",
+    "category": "Structural & Asset Integrity",
+    "url": "vibration-analysis-structures.html",
+    "description": "Evaluates structural vibration response to operating or environmental excitation to support serviceability assessment.",
+    "image": "assets/images/vibration-analysis-structures.svg"
+  },
+  {
+    "id": "supplier-audits-and-evaluation-vendor-capability",
+    "name": "Supplier Audits And Evaluation (Vendor Capability)",
+    "category": "Structural & Asset Integrity",
+    "url": "supplier-audits-and-evaluation-vendor-capability.html",
+    "description": "Evaluates supplier processes, resources and quality controls against purchaser requirements before or during procurement.",
+    "image": "assets/images/supplier-audits-and-evaluation-vendor-capability.svg"
+  },
+  {
+    "id": "turbine-blade-inspection",
+    "name": "Turbine Blade Inspection",
+    "category": "Structural & Asset Integrity",
+    "url": "turbine-blade-inspection.html",
+    "description": "Reviews turbine blade condition for damage indicators such as erosion, cracking or coating degradation using suitable inspection methods.",
+    "image": "assets/images/turbine-blade-inspection.svg"
+  },
+  {
+    "id": "fabrication-verification-dimensional-and-assembly",
+    "name": "Fabrication Verification (Dimensional And Assembly)",
+    "category": "Structural & Asset Integrity",
+    "url": "fabrication-verification-dimensional-and-assembly.html",
+    "description": "Checks fabricated assemblies against approved drawings for dimensional conformity, fit and assembly completeness.",
+    "image": "assets/images/fabrication-verification-dimensional-and-assembly.svg"
+  },
+  {
+    "id": "structural-fitness-for-purpose-assessment",
+    "name": "Structural Fitness-For-Purpose Assessment",
+    "category": "Structural & Asset Integrity",
+    "url": "structural-fitness-for-purpose-assessment.html",
+    "description": "Reviews structural condition, loads and degradation evidence to support an engineering assessment of suitability for intended use.",
+    "image": "assets/images/structural-fitness-for-purpose-assessment.svg"
+  },
+  {
+    "id": "incoming-inspection-material-acceptance",
+    "name": "Incoming Inspection (Material Acceptance)",
+    "category": "Structural & Asset Integrity",
+    "url": "incoming-inspection-material-acceptance.html",
+    "description": "Checks incoming materials or components against purchase requirements before release into production or storage.",
+    "image": "assets/images/incoming-inspection-material-acceptance.svg"
+  },
+  {
+    "id": "quality-control-qc-technician",
+    "name": "Quality Control (QC) Technician",
+    "category": "Structural & Asset Integrity",
+    "url": "quality-control-qc-technician.html",
+    "description": "Provides project-defined QC technician support for routine inspection, measurement and documentation under approved procedures.",
+    "image": "assets/images/quality-control-qc-technician.svg"
+  },
+  {
+    "id": "microwave-moisture-meter-testing",
+    "name": "Microwave Moisture Meter Testing",
+    "category": "Material & Product Testing",
+    "url": "microwave-moisture-meter-testing.html",
+    "description": "Uses microwave-based moisture measurement to estimate moisture content in suitable materials with material-specific calibration.",
+    "image": "assets/images/microwave-moisture-meter-testing.svg"
+  },
+  {
+    "id": "pressure-decay-testing-helium-hermetic-seal",
+    "name": "Pressure Decay Testing (Helium) Hermetic Seal",
+    "category": "Material & Product Testing",
+    "url": "pressure-decay-testing-helium-hermetic-seal.html",
+    "description": "Pressure decay measures pressure change in an isolated test volume to assess leakage; helium tracer testing is a separate technique and may be specified instead.",
+    "image": "assets/images/pressure-decay-testing-helium-hermetic-seal.svg"
+  },
+  {
+    "id": "piping-system-audit-wall-thickness-and-routing",
+    "name": "Piping System Audit (Wall Thickness and Routing)",
+    "category": "Structural & Asset Integrity",
+    "url": "piping-system-audit-wall-thickness-and-routing.html",
+    "description": "Reviews piping routing, accessible wall thickness and installation conformity against drawings and service conditions.",
+    "image": "assets/images/piping-system-audit-wall-thickness-and-routing.svg"
+  },
+  {
+    "id": "spectroscopy-and-elemental-analysis-xrf-xrd",
+    "name": "Spectroscopy And Elemental Analysis (XRF/XRD)",
+    "category": "Material & Product Testing",
+    "url": "spectroscopy-and-elemental-analysis-xrf-xrd.html",
+    "description": "XRF assesses elemental composition while XRD identifies crystalline phases; the methods answer different material identification questions.",
+    "image": "assets/images/spectroscopy-and-elemental-analysis-xrf-xrd.svg"
+  },
+  {
+    "id": "lockout-tagout-loto-audit",
+    "name": "Lockout/Tagout (Loto) Audit",
+    "category": "Structural & Asset Integrity",
+    "url": "lockout-tagout-loto-audit.html",
+    "description": "Reviews hazardous energy isolation procedures, records and implementation against site requirements.",
+    "image": "assets/images/lockout-tagout-loto-audit.svg"
+  },
+  {
+    "id": "pipe-support-and-bracket-inspection",
+    "name": "Pipe Support And Bracket Inspection",
+    "category": "Structural & Asset Integrity",
+    "url": "pipe-support-and-bracket-inspection.html",
+    "description": "Examines pipe supports, brackets and restraints for condition, alignment and conformity with approved support details.",
+    "image": "assets/images/pipe-support-and-bracket-inspection.svg"
+  },
+  {
+    "id": "fatigue-testing-structural-elements",
+    "name": "Fatigue Testing (Structural Elements)",
+    "category": "Material & Product Testing",
+    "url": "fatigue-testing-structural-elements.html",
+    "description": "Evaluates structural specimens under repeated loading to characterize fatigue response and failure behavior.",
+    "image": "assets/images/fatigue-testing-structural-elements.svg"
+  },
+  {
+    "id": "tensile-testing-and-coupon-extraction",
+    "name": "Tensile Testing and Coupon Extraction",
+    "category": "Material & Product Testing",
+    "url": "tensile-testing-and-coupon-extraction.html",
+    "description": "Assesses tensile properties of representative coupons extracted and prepared according to the applicable material specification.",
+    "image": "assets/images/tensile-testing-and-coupon-extraction.svg"
+  },
+  {
+    "id": "machine-safety-certification-guard-emergency-stop",
+    "name": "Machine Safety Certification (Guard, Emergency Stop)",
+    "category": "Structural & Asset Integrity",
+    "url": "machine-safety-certification-guard-emergency-stop.html",
+    "description": "Reviews machine guarding, emergency stop functions and safety documentation against applicable requirements.",
+    "image": "assets/images/machine-safety-certification-guard-emergency-stop.svg"
+  },
+  {
+    "id": "confined-space-entry-certification",
+    "name": "Confined Space Entry Certification",
+    "category": "Structural & Asset Integrity",
+    "url": "confined-space-entry-certification.html",
+    "description": "Reviews confined space entry controls, permits, competency evidence and rescue arrangements; formal authorization remains with the responsible authority.",
+    "image": "assets/images/confined-space-entry-certification.svg"
+  },
+  {
+    "id": "cross-hole-sonic-logging-csl-cast-pile",
+    "name": "Cross Hole Sonic Logging (CSL) Cast Pile",
+    "category": "Non-Destructive Testing",
+    "url": "cross-hole-sonic-logging-csl-cast-pile.html",
+    "description": "Crosshole sonic logging assesses concrete continuity between access tubes in cast-in-place deep foundations using ultrasonic travel time and signal response.",
+    "image": "assets/images/cross-hole-sonic-logging-csl-cast-pile.svg"
+  },
+  {
+    "id": "falling-weight-deflection-fwd-pavement",
+    "name": "Falling Weight Deflection (FWD) Pavement",
+    "category": "Structural & Asset Integrity",
+    "url": "falling-weight-deflection-fwd-pavement.html",
+    "description": "Falling weight deflectometer testing measures pavement response to an impulse load to support structural evaluation.",
+    "image": "assets/images/falling-weight-deflection-fwd-pavement.svg"
+  },
+  {
+    "id": "dimensional-verification-precision-measurement-gd-and-t",
+    "name": "Dimensional verification (Precision Measurement GD and T)",
+    "category": "Material & Product Testing",
+    "url": "dimensional-verification-precision-measurement-gd-and-t.html",
+    "description": "Checks component dimensions and geometric tolerances against approved drawings using suitable calibrated measurement methods.",
+    "image": "assets/images/dimensional-verification-precision-measurement-gd-and-t.svg"
+  },
+  {
+    "id": "accelerated-aging-test-premature-degradation",
+    "name": "Accelerated Aging Test (Premature Degradation)",
+    "category": "Material & Product Testing",
+    "url": "accelerated-aging-test-premature-degradation.html",
+    "description": "Uses controlled environmental exposure to compare degradation behavior under agreed accelerated aging conditions.",
+    "image": "assets/images/accelerated-aging-test-premature-degradation.svg"
+  },
+  {
+    "id": "fire-safety-audit-and-compliance-exit-routes-suppression",
+    "name": "Fire Safety Audit And Compliance (Exit Routes, Suppression)",
+    "category": "Structural & Asset Integrity",
+    "url": "fire-safety-audit-and-compliance-exit-routes-suppression.html",
+    "description": "Reviews fire protection arrangements, exit routes and suppression documentation against applicable building and fire requirements.",
+    "image": "assets/images/fire-safety-audit-and-compliance-exit-routes-suppression.svg"
+  },
+  {
+    "id": "optical-surface-profilometry",
+    "name": "Optical Surface Profilometry",
+    "category": "Material & Product Testing",
+    "url": "optical-surface-profilometry.html",
+    "description": "Optical profilometry measures surface topography without contact to characterize texture and surface features.",
+    "image": "assets/images/optical-surface-profilometry.svg"
+  },
+  {
+    "id": "strain-gauge-monitoring-real-time-stress",
+    "name": "Strain Gauge Monitoring (Real Time Stress)",
+    "category": "Structural & Asset Integrity",
+    "url": "strain-gauge-monitoring-real-time-stress.html",
+    "description": "Bonded strain gauges track local deformation under changing loads; stress is inferred only with suitable material and loading assumptions.",
+    "image": "assets/images/strain-gauge-monitoring-real-time-stress.svg"
+  },
+  {
+    "id": "safety-compliance-verification-ppe-signage",
+    "name": "Safety Compliance Verification (PPE, Signage)",
+    "category": "Structural & Asset Integrity",
+    "url": "safety-compliance-verification-ppe-signage.html",
+    "description": "A site review compares personal protective equipment and safety signage with task hazards and documented requirements.",
+    "image": "assets/images/safety-compliance-verification-ppe-signage.svg"
+  },
+  {
+    "id": "valve-inspection-and-testing-seat-leakage",
+    "name": "Valve Inspection and Testing (Seat Leakage)",
+    "category": "Material & Product Testing",
+    "url": "valve-inspection-and-testing-seat-leakage.html",
+    "description": "Valve testing assesses closure tightness and functional condition against the specified valve design and test procedure.",
+    "image": "assets/images/valve-inspection-and-testing-seat-leakage.svg"
+  },
+  {
+    "id": "expansion-joint-inspection-bellows-condition",
+    "name": "Expansion Joint Inspection (Bellows Condition)",
+    "category": "Structural & Asset Integrity",
+    "url": "expansion-joint-inspection-bellows-condition.html",
+    "description": "Inspection examines bellows, attachments and restraints for deformation, corrosion and movement-related damage.",
+    "image": "assets/images/expansion-joint-inspection-bellows-condition.svg"
+  },
+  {
+    "id": "adhesive-bond-quality-testing-shear-strength-peel",
+    "name": "Adhesive Bond Quality Testing (Shear Strength, Peel)",
+    "category": "Material & Product Testing",
+    "url": "adhesive-bond-quality-testing-shear-strength-peel.html",
+    "description": "Mechanical bond tests characterize adhesive joint resistance to shear or peeling under defined specimen and loading conditions.",
+    "image": "assets/images/adhesive-bond-quality-testing-shear-strength-peel.svg"
+  },
+  {
+    "id": "material-hardness-verification-brinell-rockwell-vickers",
+    "name": "Material Hardness Verification (Brinell, Rockwell, Vickers)",
+    "category": "Material & Product Testing",
+    "url": "material-hardness-verification-brinell-rockwell-vickers.html",
+    "description": "Indentation hardness methods evaluate resistance to permanent indentation using method-specific loads and indenters.",
+    "image": "assets/images/material-hardness-verification-brinell-rockwell-vickers.svg"
+  },
+  {
+    "id": "surface-finish-inspection-ra-rz-measurements",
+    "name": "Surface Finish Inspection (Ra/Rz Measurements)",
+    "category": "Material & Product Testing",
+    "url": "surface-finish-inspection-ra-rz-measurements.html",
+    "description": "Profile roughness measurement quantifies surface texture using specified filtering and evaluation lengths.",
+    "image": "assets/images/surface-finish-inspection-ra-rz-measurements.svg"
+  },
+  {
+    "id": "alignment-verification-shaft-runout-and-straightness",
+    "name": "Alignment Verification (Shaft Runout and Straightness)",
+    "category": "Structural & Asset Integrity",
+    "url": "alignment-verification-shaft-runout-and-straightness.html",
+    "description": "Alignment checks distinguish shaft runout, straightness and relative shaft positioning to support reliable rotating equipment operation.",
+    "image": "assets/images/alignment-verification-shaft-runout-and-straightness.svg"
+  },
+  {
+    "id": "insulation-system-testing-resistance-and-tan-delta",
+    "name": "Insulation System Testing (Resistance and Tan Delta)",
+    "category": "Material & Product Testing",
+    "url": "insulation-system-testing-resistance-and-tan-delta.html",
+    "description": "Electrical insulation assessment uses resistance and dielectric loss measurements to identify changes in insulation condition.",
+    "image": "assets/images/insulation-system-testing-resistance-and-tan-delta.svg"
+  },
+  {
+    "id": "surface-cleanliness-verification-particulate-analysis",
+    "name": "Surface Cleanliness Verification (Particulate Analysis)",
+    "category": "Material & Product Testing",
+    "url": "surface-cleanliness-verification-particulate-analysis.html",
+    "description": "Surface cleanliness checks assess particulate contamination using agreed collection and evaluation methods.",
+    "image": "assets/images/surface-cleanliness-verification-particulate-analysis.svg"
+  },
+  {
+    "id": "thermal-cycling-testing-temperature-stress",
+    "name": "Thermal Cycling Testing (Temperature Stress)",
+    "category": "Material & Product Testing",
+    "url": "thermal-cycling-testing-temperature-stress.html",
+    "description": "Repeated temperature changes evaluate the response of materials or assemblies to thermal expansion and contraction.",
+    "image": "assets/images/thermal-cycling-testing-temperature-stress.svg"
+  },
+  {
+    "id": "high-speed-video-analysis-dynamic-events",
+    "name": "High-Speed Video Analysis (Dynamic Events)",
+    "category": "Material & Product Testing",
+    "url": "high-speed-video-analysis-dynamic-events.html",
+    "description": "High-speed imaging records transient motion for frame-by-frame evaluation of dynamic events.",
+    "image": "assets/images/high-speed-video-analysis-dynamic-events.svg"
+  },
+  {
+    "id": "slab-and-column-integrity-voids-and-delamination",
+    "name": "Slab and Column Integrity (Voids and Delamination)",
+    "category": "Structural & Asset Integrity",
+    "url": "slab-and-column-integrity-voids-and-delamination.html",
+    "description": "Targeted structural assessment combines suitable non-destructive methods to investigate suspected internal voids or delamination.",
+    "image": "assets/images/slab-and-column-integrity-voids-and-delamination.svg"
+  },
+  {
+    "id": "gasket-condition-assessment-compression-set",
+    "name": "Gasket Condition Assessment (Compression Set)",
+    "category": "Material & Product Testing",
+    "url": "gasket-condition-assessment-compression-set.html",
+    "description": "Gasket assessment examines sealing surfaces and material recovery after compression to support maintenance decisions.",
+    "image": "assets/images/gasket-condition-assessment-compression-set.svg"
+  },
+  {
+    "id": "fire-safety-system-testing-sprinkler-alarm",
+    "name": "Fire Safety System Testing (Sprinkler, Alarm)",
+    "category": "Structural & Asset Integrity",
+    "url": "fire-safety-system-testing-sprinkler-alarm.html",
+    "description": "Functional verification examines selected fire detection, alarm and sprinkler system features against approved inspection and testing requirements.",
+    "image": "assets/images/fire-safety-system-testing-sprinkler-alarm.svg"
+  },
+  {
+    "id": "flange-and-bolted-joint-inspection-bolt-torque",
+    "name": "Flange and Bolted Joint Inspection (Bolt Torque)",
+    "category": "Structural & Asset Integrity",
+    "url": "flange-and-bolted-joint-inspection-bolt-torque.html",
+    "description": "Flanged connections are examined for assembly condition, gasket seating and documented tightening requirements.",
+    "image": "assets/images/flange-and-bolted-joint-inspection-bolt-torque.svg"
+  },
+  {
+    "id": "coating-condition-assessment-thickness-and-adhesion",
+    "name": "Coating Condition Assessment (Thickness and Adhesion)",
+    "category": "Paint & Coating Inspection",
+    "url": "coating-condition-assessment-thickness-and-adhesion.html",
+    "description": "Existing protective coatings are assessed for deterioration, adhesion and thickness to inform maintenance planning.",
+    "image": "assets/images/coating-condition-assessment-thickness-and-adhesion.svg"
+  },
+  {
+    "id": "historic-preservation-assessment",
+    "name": "Historic Preservation Assessment",
+    "category": "Structural & Asset Integrity",
+    "url": "historic-preservation-assessment.html",
+    "description": "Condition surveys of heritage structures document deterioration while prioritizing conservation and minimal intervention.",
+    "image": "assets/images/historic-preservation-assessment.svg"
+  },
+  {
+    "id": "weight-and-mass-verification-actual-vs-nominal",
+    "name": "Weight and Mass Verification (Actual Vs Nominal)",
+    "category": "Material & Product Testing",
+    "url": "weight-and-mass-verification-actual-vs-nominal.html",
+    "description": "Mass verification compares measured item mass with declared values under agreed measurement conditions.",
+    "image": "assets/images/weight-and-mass-verification-actual-vs-nominal.svg"
+  },
+  {
+    "id": "drone-inspection-high-altitude-hazardous",
+    "name": "Drone Inspection (High Altitude/Hazardous)",
+    "category": "Structural & Asset Integrity",
+    "url": "drone-inspection-high-altitude-hazardous.html",
+    "description": "Remote aerial imaging supports visual surveys of difficult-to-access assets without routine direct access.",
+    "image": "assets/images/drone-inspection-high-altitude-hazardous.svg"
+  },
+  {
+    "id": "settlement-monitoring-dial-gauge-tracking",
+    "name": "Settlement Monitoring (Dial Gauge Tracking)",
+    "category": "Structural & Asset Integrity",
+    "url": "settlement-monitoring-dial-gauge-tracking.html",
+    "description": "Repeated displacement readings track movement relative to a stable reference during loading or over time.",
+    "image": "assets/images/settlement-monitoring-dial-gauge-tracking.svg"
+  },
+  {
+    "id": "filtration-system-inspection-media-and-housing",
+    "name": "Filtration System Inspection (Media and Housing)",
+    "category": "Structural & Asset Integrity",
+    "url": "filtration-system-inspection-media-and-housing.html",
+    "description": "Filtration inspection examines media, seals, housings and operating records for bypass, damage and performance concerns.",
+    "image": "assets/images/filtration-system-inspection-media-and-housing.svg"
+  },
+  {
+    "id": "final-inspection-and-verification-pre-shipment",
+    "name": "Final Inspection and Verification (Pre-Shipment)",
+    "category": "Structural & Asset Integrity",
+    "url": "final-inspection-and-verification-pre-shipment.html",
+    "description": "Pre-shipment verification checks finished goods against purchase requirements before release.",
+    "image": "assets/images/final-inspection-and-verification-pre-shipment.svg"
+  },
+  {
+    "id": "packaging-inspection-and-verification",
+    "name": "Packaging Inspection and Verification",
+    "category": "Material & Product Testing",
+    "url": "packaging-inspection-and-verification.html",
+    "description": "Packaging checks evaluate protection, identification and conformity to agreed transport and storage requirements.",
+    "image": "assets/images/packaging-inspection-and-verification.svg"
+  },
+  {
+    "id": "environmental-compliance-audit-waste-emissions",
+    "name": "Environmental Compliance Audit (Waste, Emissions)",
+    "category": "Structural & Asset Integrity",
+    "url": "environmental-compliance-audit-waste-emissions.html",
+    "description": "Environmental audits review waste handling, emission records and applicable permit obligations.",
+    "image": "assets/images/environmental-compliance-audit-waste-emissions.svg"
+  },
+  {
+    "id": "documentation-and-certificate-audit-coc-test-reports",
+    "name": "Documentation and Certificate Audit (COC, Test Reports)",
+    "category": "Structural & Asset Integrity",
+    "url": "documentation-and-certificate-audit-coc-test-reports.html",
+    "description": "Document audits check traceability, completeness and consistency of certificates and inspection records.",
+    "image": "assets/images/documentation-and-certificate-audit-coc-test-reports.svg"
+  },
+  {
+    "id": "permeability-testing-magnetic-material",
+    "name": "Permeability Testing (Magnetic Material)",
+    "category": "Material & Product Testing",
+    "url": "permeability-testing-magnetic-material.html",
+    "description": "Magnetic permeability characterization evaluates how a material responds to an applied magnetic field under defined conditions.",
+    "image": "assets/images/permeability-testing-magnetic-material.svg"
+  },
+  {
+    "id": "thermography-ir-imaging-electrical-hotspot",
+    "name": "Thermography (IR Imaging) Electrical Hotspot",
+    "category": "Non-Destructive Testing",
+    "url": "thermography-ir-imaging-electrical-hotspot.html",
+    "description": "Infrared imaging identifies apparent surface temperature anomalies in electrical assets under suitable operating conditions.",
+    "image": "assets/images/thermography-ir-imaging-electrical-hotspot.svg"
+  },
+  {
+    "id": "thermography-drone-based-large-scale-survey",
+    "name": "Thermography (Drone-Based) Large-Scale Survey",
+    "category": "Non-Destructive Testing",
+    "url": "thermography-drone-based-large-scale-survey.html",
+    "description": "Aerial thermal imaging supports screening of broad asset areas for temperature patterns requiring investigation.",
+    "image": "assets/images/thermography-drone-based-large-scale-survey.svg"
+  },
+  {
+    "id": "visual-testing-vt-optical-inspection",
+    "name": "Visual Testing (VT) / Optical Inspection",
+    "category": "Non-Destructive Testing",
+    "url": "visual-testing-vt-optical-inspection.html",
+    "description": "Visual testing examines accessible surfaces for visible discontinuities and workmanship deviations under defined viewing conditions.",
+    "image": "assets/images/visual-testing-vt-optical-inspection.svg"
+  },
+  {
+    "id": "environmental-impact-assessment-testing",
+    "name": "Environmental Impact Assessment Testing",
+    "category": "Structural & Asset Integrity",
+    "url": "environmental-impact-assessment-testing.html",
+    "description": "Environmental baseline measurements support assessment of potential project impacts on air, water, soil and noise.",
+    "image": "assets/images/environmental-impact-assessment-testing.svg"
+  },
+  {
+    "id": "tpi-manpower-inspection-specialists",
+    "name": "TPI Manpower (Inspection Specialists)",
+    "category": "Structural & Asset Integrity",
+    "url": "tpi-manpower-inspection-specialists.html",
+    "description": "Third-party inspection staffing supports assignment of discipline-specific inspectors to agreed surveillance and witness points.",
+    "image": "assets/images/tpi-manpower-inspection-specialists.svg"
+  },
+  {
+    "id": "dpr-preparation-support-services",
+    "name": "DPR Preparation Support Services",
+    "category": "Structural & Asset Integrity",
+    "url": "dpr-preparation-support-services.html",
+    "description": "Detailed project report preparation support organizes engineering inputs, scope, cost assumptions and implementation dependencies into a reviewable document.",
+    "image": "assets/images/dpr-preparation-support-services.svg"
+  },
+  {
+    "id": "tank-roof-inspection-sealing-structural",
+    "name": "Tank Roof Inspection (Sealing & Structural)",
+    "category": "Structural & Asset Integrity",
+    "url": "tank-roof-inspection-sealing-structural.html",
+    "description": "Tank roof inspection assesses accessible roof plates, supports, drainage and sealing arrangements for deterioration and functional defects.",
+    "image": "assets/images/tank-roof-inspection-sealing-structural.svg"
+  },
+  {
+    "id": "compressor-inspection-mechanical-seals",
+    "name": "Compressor Inspection (Mechanical Seals)",
+    "category": "Structural & Asset Integrity",
+    "url": "compressor-inspection-mechanical-seals.html",
+    "description": "Compressor inspection evaluates seal condition and associated leakage or operating evidence to support maintenance decisions.",
+    "image": "assets/images/compressor-inspection-mechanical-seals.svg"
+  },
+  {
+    "id": "pressure-vessel-inspection-asme-compliance",
+    "name": "Pressure Vessel Inspection (ASME Compliance)",
+    "category": "Structural & Asset Integrity",
+    "url": "pressure-vessel-inspection-asme-compliance.html",
+    "description": "Pressure vessel inspection reviews condition, fabrication or in-service records against the applicable design and inspection basis.",
+    "image": "assets/images/pressure-vessel-inspection-asme-compliance.svg"
+  },
+  {
+    "id": "offshore-rigs-and-platform-inspection",
+    "name": "Offshore Rigs and Platform Inspection",
+    "category": "Structural & Asset Integrity",
+    "url": "offshore-rigs-and-platform-inspection.html",
+    "description": "Offshore platform inspection evaluates accessible structural and mechanical asset condition within a defined marine inspection scope.",
+    "image": "assets/images/offshore-rigs-and-platform-inspection.svg"
+  },
+  {
+    "id": "pump-inspection-bearing-seal-impeller",
+    "name": "Pump Inspection (Bearing, Seal, Impeller)",
+    "category": "Structural & Asset Integrity",
+    "url": "pump-inspection-bearing-seal-impeller.html",
+    "description": "Pump condition assessment examines evidence of wear, leakage and hydraulic or mechanical deterioration affecting reliability.",
+    "image": "assets/images/pump-inspection-bearing-seal-impeller.svg"
+  },
+  {
+    "id": "turbine-inspection-power-plants",
+    "name": "Turbine Inspection (Power Plants)",
+    "category": "Structural & Asset Integrity",
+    "url": "turbine-inspection-power-plants.html",
+    "description": "Power plant turbine inspection coordinates assessment of accessible turbine assemblies, operating records and maintenance findings.",
+    "image": "assets/images/turbine-inspection-power-plants.svg"
+  },
+  {
+    "id": "gas-turbine-inspection-hot-gas-path",
+    "name": "Gas Turbine Inspection (Hot Gas Path)",
+    "category": "Structural & Asset Integrity",
+    "url": "gas-turbine-inspection-hot-gas-path.html",
+    "description": "Hot gas path inspection focuses on combustion and turbine components exposed to elevated temperatures, including evidence of cracking, oxidation and coating degradation.",
+    "image": "assets/images/gas-turbine-inspection-hot-gas-path.svg"
+  },
+  {
+    "id": "steam-turbine-inspection-rotor-integrity",
+    "name": "Steam Turbine Inspection (Rotor Integrity)",
+    "category": "Structural & Asset Integrity",
+    "url": "steam-turbine-inspection-rotor-integrity.html",
+    "description": "Steam turbine rotor integrity assessment reviews rotor condition and relevant examination records for degradation affecting continued service.",
+    "image": "assets/images/steam-turbine-inspection-rotor-integrity.svg"
+  },
+  {
+    "id": "switchgear-inspection-circuit-breaker-contacts",
+    "name": "Switchgear Inspection (Circuit Breaker Contacts)",
+    "category": "Structural & Asset Integrity",
+    "url": "switchgear-inspection-circuit-breaker-contacts.html",
+    "description": "Switchgear inspection evaluates breaker contact condition and associated maintenance evidence to identify deterioration affecting switching reliability.",
+    "image": "assets/images/switchgear-inspection-circuit-breaker-contacts.svg"
+  },
+  {
+    "id": "generator-inspection-and-testing-power-plants",
+    "name": "Generator Inspection and Testing (Power Plants)",
+    "category": "Structural & Asset Integrity",
+    "url": "generator-inspection-and-testing-power-plants.html",
+    "description": "Generator assessment reviews electrical and mechanical condition evidence, including winding insulation and cooling system findings.",
+    "image": "assets/images/generator-inspection-and-testing-power-plants.svg"
+  },
+  {
+    "id": "conveyor-system-inspection-mining-manufacturing",
+    "name": "Conveyor System Inspection (Mining, Manufacturing)",
+    "category": "Structural & Asset Integrity",
+    "url": "conveyor-system-inspection-mining-manufacturing.html",
+    "description": "Conveyor inspection assesses accessible belt, pulley, roller, support and guarding condition to identify maintenance and safety concerns.",
+    "image": "assets/images/conveyor-system-inspection-mining-manufacturing.svg"
+  },
+  {
+    "id": "lifting-equipment-audit-mining-construction",
+    "name": "Lifting Equipment Audit (Mining, Construction)",
+    "category": "Structural & Asset Integrity",
+    "url": "lifting-equipment-audit-mining-construction.html",
+    "description": "Lifting equipment audit reviews equipment identification, examination records, maintenance and visible condition against agreed lifting safety requirements.",
+    "image": "assets/images/lifting-equipment-audit-mining-construction.svg"
+  },
+  {
+    "id": "dimensional-accuracy-audit-tolerance-stack-up",
+    "name": "Dimensional Accuracy Audit (Tolerance Stack-Up)",
+    "category": "Material & Product Testing",
+    "url": "dimensional-accuracy-audit-tolerance-stack-up.html",
+    "description": "Evaluates how individual dimensional tolerances accumulate across mating components and affect assembly clearance, alignment and fit.",
+    "image": "assets/images/dimensional-accuracy-audit-tolerance-stack-up.svg"
+  },
+  {
+    "id": "cable-system-inspection-insulation-and-termination",
+    "name": "Cable System Inspection (Insulation and Termination)",
+    "category": "Structural & Asset Integrity",
+    "url": "cable-system-inspection-insulation-and-termination.html",
+    "description": "Reviews cable routes, insulation condition, terminations and installation records to identify deterioration and installation deficiencies.",
+    "image": "assets/images/cable-system-inspection-insulation-and-termination.svg"
+  },
+  {
+    "id": "motor-inspection-and-testing-industrial",
+    "name": "Motor Inspection and Testing (Industrial)",
+    "category": "Structural & Asset Integrity",
+    "url": "motor-inspection-and-testing-industrial.html",
+    "description": "Assesses industrial motor condition through mechanical examination and review of electrical and operating measurements.",
+    "image": "assets/images/motor-inspection-and-testing-industrial.svg"
+  },
+  {
+    "id": "scaffolding-inspection-temporary-permanent-structures",
+    "name": "Scaffolding Inspection (Temporary/Permanent Structures)",
+    "category": "Structural & Asset Integrity",
+    "url": "scaffolding-inspection-temporary-permanent-structures.html",
+    "description": "Reviews scaffold configuration, access, support and protective features against the approved design and site safety requirements.",
+    "image": "assets/images/scaffolding-inspection-temporary-permanent-structures.svg"
+  },
+  {
+    "id": "ropeway-inspection-complete-system-annual-statutory",
+    "name": "Ropeway Inspection (Complete System Annual Statutory)",
+    "category": "Structural & Asset Integrity",
+    "url": "ropeway-inspection-complete-system-annual-statutory.html",
+    "description": "Reviews ropeway system condition and maintenance evidence, including ropes, carriers, stations, drives and safety systems, to support periodic inspection planning.",
+    "image": "assets/images/ropeway-inspection-complete-system-annual-statutory.svg"
+  },
+  {
+    "id": "pipeline-inspection-and-integrity-o-g-cgd-lng-chemicals",
+    "name": "Pipeline Inspection and Integrity (O&G, CGD, LNG, Chemicals)",
+    "category": "Structural & Asset Integrity",
+    "url": "pipeline-inspection-and-integrity-o-g-cgd-lng-chemicals.html",
+    "description": "Integrates pipeline condition data, corrosion history and inspection findings to support integrity assessment and maintenance planning.",
+    "image": "assets/images/pipeline-inspection-and-integrity-o-g-cgd-lng-chemicals.svg"
+  },
+  {
+    "id": "tank-inspection-integrity-storage-tanks-5-50m-capacity",
+    "name": "Tank Inspection & Integrity (Storage Tanks 5-50M Capacity)",
+    "category": "Structural & Asset Integrity",
+    "url": "tank-inspection-integrity-storage-tanks-5-50m-capacity.html",
+    "description": "Reviews storage tank shell, floor, roof and associated condition records to support integrity and maintenance decisions.",
+    "image": "assets/images/tank-inspection-integrity-storage-tanks-5-50m-capacity.svg"
+  }
+]

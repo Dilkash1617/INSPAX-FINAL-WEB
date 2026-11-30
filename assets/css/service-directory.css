@@ -1,0 +1,15 @@
+/* Directory-only styles: shared INSPAX navy/orange design. */
+.ix-directory [hidden]{display:none!important}
+.ix-directory .ix-filters{grid-template-columns:minmax(0,2fr) minmax(0,1.4fr) minmax(0,1fr) auto;align-items:end;background:#f4f7fb;padding:20px;border:1px solid #dce3eb;border-radius:8px}
+.ix-directory .ix-filters label{font-weight:700;font-size:14px;min-width:0}
+.ix-directory .ix-filters input,.ix-directory .ix-filters select{margin-top:6px;min-height:44px;font:inherit;font-weight:400}
+.ix-directory .ix-card{display:flex;flex-direction:column;gap:10px;box-shadow:0 4px 14px #09264a0a}
+.ix-directory .ix-card h2,.ix-directory .ix-card p{margin:0}.ix-directory .ix-card p{color:#263445;line-height:1.6}
+.ix-directory .ix-dir-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:12px}
+.ix-directory .ix-dir-primary,.ix-directory .ix-dir-secondary{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 15px;border:1px solid #09264a;border-radius:5px;font:700 14px/1.4 Arial,sans-serif;text-decoration:none;cursor:pointer;margin:0;transition:background .2s,color .2s}
+.ix-directory .ix-dir-primary{background:#f28c28;color:#09264a;border-color:#f28c28}.ix-directory .ix-dir-primary:hover{background:#e77c13}
+.ix-directory .ix-dir-secondary{background:white;color:#09264a}.ix-directory .ix-dir-secondary:hover{background:#09264a;color:white}
+.ix-directory .ix-dir-more{text-align:center;margin:28px 0}.ix-directory .ix-dir-empty{grid-column:1/-1;padding:24px;background:#f4f7fb;border-radius:8px}
+@media(max-width:900px){.ix-directory .ix-filters{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.ix-directory .ix-filters{grid-template-columns:1fr;padding:14px}.ix-directory .ix-dir-actions>*{flex:1 1 auto}}
+@media(prefers-reduced-motion:reduce){.ix-directory .ix-dir-primary,.ix-directory .ix-dir-secondary{transition:none}}

@@ -1,0 +1,29 @@
+/* Industry layouts use the shared service design tokens and typography. */
+.ix-ind .wrap{width:min(1160px,92%);margin:auto}
+.ix-ind .industry-hero{min-height:510px;display:flex;align-items:center;background:linear-gradient(90deg,var(--dark),#173859);color:#fff;padding:85px 0}
+.ix-ind .split{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;align-items:center}
+.ix-ind h1{color:#fff;font-size:clamp(35px,5vw,55px);line-height:1.13;margin:15px 0 20px;overflow-wrap:anywhere}
+.ix-ind .industry-hero h2{color:#fff;font-size:21px}
+.ix-ind .industry-hero p{max-width:740px;color:#e2eaf2;font-size:17px;margin:0 0 28px}
+.ix-ind img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:10px;box-shadow:0 10px 30px #0002}
+.ix-ind .tag{color:#ffb45e;font-size:13px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}
+/* Match existing service CTA classes and dimensions. */
+.ix-ind .btn{display:inline-block;padding:13px 23px;border-radius:5px;font-weight:700;margin:5px 8px 5px 0;transition:background-color .2s,color .2s}
+.ix-ind .btn-primary{background:var(--orange);color:#fff}
+.ix-ind .btn-primary:hover{background:#d87517;color:#fff}
+.ix-ind .btn-outline{border:1px solid var(--navy);color:var(--navy)}
+.ix-ind .btn-outline:hover{background:var(--navy);color:#fff}
+.ix-ind .industry-hero .btn-outline{border-color:#fff;color:#fff}
+.ix-ind .industry-hero .btn-outline:hover{background:#fff;color:var(--navy)}
+.ix-ind section:not(.industry-hero){padding:72px 0}
+.ix-ind .tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.ix-ind .tile{border:1px solid #e8edf3;border-radius:9px;padding:27px 24px;background:#fff;box-shadow:0 5px 18px #0a23410d;min-width:0}
+.ix-ind .tile p{color:#657386}
+.ix-ind .soft{background:var(--light)}
+.ix-ind .crumb{padding:15px 0;font-size:14px}
+.ix-ind a:not(.btn){color:var(--navy)}
+.ix-ind a:not(.btn):hover{text-decoration:underline}
+.ix-ind .tile a{font-weight:700}
+.ix-ind a:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+@media(max-width:750px){.ix-ind .split,.ix-ind .tiles{grid-template-columns:1fr}.ix-ind .industry-hero{min-height:0;padding:48px 0}.ix-ind section:not(.industry-hero){padding:48px 0}.ix-ind h2{font-size:26px}}
+@media(max-width:420px){.ix-ind .btn{display:block;text-align:center;margin:8px 0}.ix-ind h1{font-size:30px}}

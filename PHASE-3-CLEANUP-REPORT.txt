@@ -1,0 +1,83 @@
+INSPAX Phase 3 cleanup
+Duplicate website files removed: 667 (all byte-identical to root).
+Nested VS Code settings omitted (editor-only).
+Unreferenced SVG assets removed: 0.
+HTML files retained: 199.
+Image map rows retained: 233.
+Local HTML/CSS references checked: 3650.
+Unresolved local references: 66.
+Homepage SHA-256: ea287a7e8d4f89b119d66efd31c4725f929a5fec64e7011204620dd41ef785f6 (unchanged).
+All retained HTML/CSS/JS files byte-identical to input.
+No file renaming or CSS/JS removal: retained to avoid breaking dynamic dependencies.
+External URLs, interactive forms and browser rendering not tested.
+
+UNRESOLVED REFERENCES
+('templates/service-template.html', 'link', 'assets/css/services.css')
+('templates/service-template.html', 'link', 'assets/css/GRP-SERVICE-index.html.css')
+('templates/service-template.html', 'a', 'index.html')
+('templates/service-template.html', 'a', 'index.html')
+('templates/service-template.html', 'a', 'about-us.html')
+('templates/service-template.html', 'a', 'services.html')
+('templates/service-template.html', 'a', 'CRACK-ASSESSMENT-MONITORING-inde.html')
+('templates/service-template.html', 'a', 'GRP-SERVICE-index.html')
+('templates/service-template.html', 'a', 'Plant-Risk-Ass.html')
+('templates/service-template.html', 'a', 'Certified-NDT.html')
+('templates/service-template.html', 'a', 'INDUSTRIAL-QA-QC-SKILL-index.html')
+('templates/service-template.html', 'a', 'TECHNICAL-TRANING-index.html')
+('templates/service-template.html', 'a', 'DFT-SERVICE-index.html')
+('templates/service-template.html', 'a', 'TPI,BGAS-service.html')
+('templates/service-template.html', 'a', 'HYSTERESIS-LOOP-ANALYSIS-index.html')
+('templates/service-template.html', 'a', 'Refractive-Index-Density-testing-index.html')
+('templates/service-template.html', 'a', 'SEALANT-JOINT-TESTING-index.html')
+('templates/service-template.html', 'a', 'WATER-INGRESS-TESTING-index.html')
+('templates/service-template.html', 'a', 'ndt-services.html')
+('templates/service-template.html', 'a', 'index.html#ind-title')
+('templates/service-template.html', 'a', 'contact-us.html')
+('templates/service-template.html', 'a', 'index.html')
+('templates/service-template.html', 'a', 'about-us.html')
+('templates/service-template.html', 'a', 'services.html')
+('templates/service-template.html', 'a', 'index.html#ind-title')
+('templates/service-template.html', 'a', 'assets/PDF/inspax_Brochure.pdf')
+('templates/service-template.html', 'a', 'services.html?category=Structural%20%26%20Asset%20Integrity')
+('templates/service-template.html', 'a', 'services.html?category=Technical%20Training')
+('templates/service-template.html', 'a', 'services.html?category=Paint%20%26%20Coating%20Inspection')
+('templates/service-template.html', 'a', 'services.html?category=Material%20%26%20Product%20Testing')
+('templates/service-template.html', 'a', 'services.html?category=Non-Destructive%20Testing')
+('templates/service-template.html', 'script', 'assets/js/services.js')
+('components/footer.html', 'a', 'index.html')
+('components/footer.html', 'a', 'about-us.html')
+('components/footer.html', 'a', 'certifications.html')
+('components/footer.html', 'a', 'services.html')
+('components/footer.html', 'a', 'index.html#ind-title')
+('components/footer.html', 'a', 'assets/PDF/inspax_Brochure.pdf')
+('components/footer.html', 'a', 'services.html?category=Structural%20%26%20Asset%20Integrity')
+('components/footer.html', 'a', 'services.html?category=Technical%20Training')
+('components/footer.html', 'a', 'services.html?category=Paint%20%26%20Coating%20Inspection')
+('components/footer.html', 'a', 'services.html?category=Material%20%26%20Product%20Testing')
+('components/footer.html', 'a', 'services.html?category=Non-Destructive%20Testing')
+('components/navbar.html', 'a', 'index.html')
+('components/navbar.html', 'a', 'index.html')
+('components/navbar.html', 'a', 'about-us.html')
+('components/navbar.html', 'a', 'services.html')
+('components/navbar.html', 'a', 'CRACK-ASSESSMENT-MONITORING-inde.html')
+('components/navbar.html', 'a', 'GRP-SERVICE-index.html')
+('components/navbar.html', 'a', 'Plant-Risk-Ass.html')
+('components/navbar.html', 'a', 'Certified-NDT.html')
+('components/navbar.html', 'a', 'INDUSTRIAL-QA-QC-SKILL-index.html')
+('components/navbar.html', 'a', 'TECHNICAL-TRANING-index.html')
+('components/navbar.html', 'a', 'DFT-SERVICE-index.html')
+('components/navbar.html', 'a', 'TPI,BGAS-service.html')
+('components/navbar.html', 'a', 'HYSTERESIS-LOOP-ANALYSIS-index.html')
+('components/navbar.html', 'a', 'Refractive-Index-Density-testing-index.html')
+('components/navbar.html', 'a', 'SEALANT-JOINT-TESTING-index.html')
+('components/navbar.html', 'a', 'WATER-INGRESS-TESTING-index.html')
+('components/navbar.html', 'a', 'ndt-services.html')
+('components/navbar.html', 'a', 'industries.html')
+('components/navbar.html', 'a', 'oil-gas-petrochemicals-chemical-processing.html')
+('components/navbar.html', 'a', 'civil-infrastructure-transportation-utilities.html')
+('components/navbar.html', 'a', 'power-generation-transmission-renewable-energy.html')
+('components/navbar.html', 'a', 'heavy-fabrication-steel-advanced-manufacturing.html')
+('components/navbar.html', 'a', 'contact-us.html')
+
+REMOVED SVG FILES
+

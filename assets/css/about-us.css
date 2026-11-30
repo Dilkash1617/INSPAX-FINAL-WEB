@@ -1,0 +1,7 @@
+/* About Us layout only: shared service and industry styles remain unchanged. */
+.ix-about .about-values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.ix-about .about-contact{background:var(--navy);color:white;text-align:center}
+.ix-about .about-contact h2,.ix-about .about-contact a:not(.btn){color:white}
+.ix-about .about-contact .btn-outline{border-color:white;color:white}
+.ix-about .about-contact .btn-outline:hover{background:white;color:var(--navy)}
+@media(max-width:750px){.ix-about .about-values{grid-template-columns:1fr}}

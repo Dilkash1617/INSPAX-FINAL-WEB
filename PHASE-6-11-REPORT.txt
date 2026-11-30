@@ -1,0 +1,8 @@
+Phase 6: shared quote form limits, whitespace and document URL validation, honest handoff status; WhatsApp same-tab handoff; email alternative retained.
+Phases 7–9 changes: {'robots meta': 194, 'breadcrumb': 185, 'image decoding': 13, 'lazy images': 3}
+Root HTML pages: 195; service registry: 185; homepage SHA256: ea287a7e8d4f89b119d66efd31c4725f929a5fec64e7011204620dd41ef785f6
+Root HTML local missing references: 0; JSON-LD / JS syntax errors: 0
+[]
+[]
+Duplicate titles: {}
+Browser, live delivery, hosting headers and Google indexing not verified. Phase 4 and 10 skipped.

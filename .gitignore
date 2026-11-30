@@ -1,0 +1,22 @@
+# Environment and credentials
+.env
+.env.*
+!.env.example
+smtp-config.php
+config.local.php
+
+# Customer uploads
+uploads/
+
+# Log files
+*.log
+
+# ZIP files
+*.zip
+
+# Editor settings
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db

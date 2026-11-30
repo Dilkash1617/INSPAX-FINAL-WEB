@@ -1,0 +1,38 @@
+/* Phase 5: non-home pages only. Preserve existing desktop design and image paths. */
+.ix-header .ix-panel a { color: var(--ix-navy); }
+.ix-header .ix-panel a:focus-visible, .ix-header .ix-panel a:hover { text-decoration: underline; }
+.ix-service img.ix-manual-image { max-width:100%; height:auto; object-fit:contain; }
+.ix-service :is(.hero-grid,.intro-grid,.split,.cards-grid,.process-grid,.spec-grid,.gallery,.tiles)>*, .ix-directory .ix-cards>* { min-width:0; }
+.ix-service :is(h1,h2,h3), .ix-directory :is(h1,h2,h3), .ix-footer a { overflow-wrap:anywhere; }
+.ix-service :is(input,select,textarea), #ix-quote-dialog :is(input,select,textarea) { max-width:100%; min-width:0; box-sizing:border-box; }
+.ix-service :is(a,button,input,select,textarea):focus-visible, .ix-header :is(a,button,input):focus-visible, #ix-quote-dialog :is(button,input,select,textarea):focus-visible { outline:3px solid #f28c28; outline-offset:3px; }
+@media(max-width:1050px){
+ .ix-header nav.ix-open { max-height:75vh; max-height:75dvh; gap:8px; }
+ .ix-header nav>a,.ix-header .ix-drop>button { display:flex; align-items:center; min-height:44px; text-align:left; }
+ .ix-header .ix-drop>button { width:100%; }
+ .ix-header .ix-panel { width:100%; max-width:100%; }
+ .ix-header .ix-panel a { min-height:44px; }
+ .ix-service .section,.ix-ind section:not(.industry-hero) { padding-block:48px; }
+}
+@media(max-width:768px){
+ .ix-service .container,.ix-ind .wrap { width:92%; }
+ .ix-service :is(.hero-grid,.intro-grid,.split) { grid-template-columns:minmax(0,1fr); }
+ .ix-service :is(.hero-grid,.intro-grid,.split) { gap:24px; }
+ .ix-service .section-title { margin-bottom:26px; }
+ .ix-service .section,.ix-ind section:not(.industry-hero) { padding-block:36px; }
+ .ix-ind .industry-hero { min-height:0; padding-block:48px; }
+ .ix-service :is(.btn,.action),.ix-ind .btn { max-width:100%; white-space:normal; overflow-wrap:anywhere; }
+ .ix-service table { display:block; max-width:100%; overflow-x:auto; }
+ #ix-quote-dialog { box-sizing:border-box; width:min(94vw,680px); max-height:90vh; max-height:90dvh; overflow:auto; }
+ #ix-quote-dialog :is(input,select,textarea) { font-size:16px; }
+}
+@media(max-width:480px){
+ .ix-header .ix-bar { padding-inline:4%; }
+ .ix-header .ix-brand small { font-size:9px; }
+ .ix-service :is(.cards-grid,.process-grid,.spec-grid,.tiles,.gallery) { grid-template-columns:minmax(0,1fr); }
+ .ix-service .hero h1,.ix-ind h1 { font-size:clamp(26px,8vw,36px); line-height:1.2; }
+ .ix-service .btn,.ix-ind .btn { min-height:44px; box-sizing:border-box; }
+}
+@media(prefers-reduced-motion:reduce){
+ .ix-service *, .ix-header *, .ix-directory * { scroll-behavior:auto!important; animation-duration:.01ms!important; transition-duration:.01ms!important; }
+}

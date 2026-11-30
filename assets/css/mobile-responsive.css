@@ -1,0 +1,26 @@
+/* Phase 9: narrow-screen safeguards; desktop design and image paths unchanged. */
+@media (max-width:1050px){
+ .ix-bar{gap:10px}.ix-brand{min-width:0;flex-shrink:1}.ix-brand>span{min-width:0;overflow-wrap:anywhere}.ix-toggle{flex-shrink:0;min-height:44px;min-width:44px}.ix-header nav.ix-open{max-height:75dvh;overscroll-behavior:contain}.ix-header nav a,.ix-header nav button{min-height:44px}.ix-panel{max-width:100%;overscroll-behavior:contain}
+}
+@media (max-width:768px){
+ .ix-service,.ix-directory,.ix-footer,.page-home #main{overflow-wrap:anywhere}
+ .ix-service :is(.hero-grid,.intro-grid,.advantage-grid,.cards-grid,.process-grid,.spec-grid,.gallery,.footer-grid,.split,.tiles)>*,.ix-directory :is(.ix-filters,.ix-cards)>*,.ix-footgrid>*,.page-home #main :is(.hero-grid,.split,.service-row,.hp-discovery-head,.hp-credentials-inner)>*{min-width:0}
+ .ix-service :is(.btn,.action),.page-home #main .btn{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+ .ix-service table{display:block;max-width:100%;overflow-x:auto}
+ .ix-service iframe,.ix-service video{max-width:100%}
+ #ix-quote-dialog{max-width:94vw;max-height:90dvh;margin:auto;overscroll-behavior:contain}
+ #ix-quote-dialog :is(input,select,textarea),.ix-directory :is(input,select),.page-home #main .hp-search input,.ix-panel input{font-size:16px}
+ #ix-quote-dialog .ix-q-grid>*{min-width:0}
+ #ix-quote-dialog button{min-height:44px;max-width:100%;white-space:normal}
+ .ix-directory .ix-card h2{overflow-wrap:anywhere}
+}
+@media (max-width:520px){
+ .ix-service .hero h1{font-size:clamp(26px,8vw,36px);overflow-wrap:anywhere}
+ .ix-service .section h2{font-size:clamp(24px,7vw,30px)}
+ .ix-service .btn,.page-home #main .btn{min-height:44px;text-align:center}
+ .ix-directory .ix-dir-actions>*{flex:1 1 100%}
+ #ix-quote-dialog .ix-q-actions>*{flex:1 1 100%}
+ .page-home #main .hp-credential-actions>.btn{width:100%}
+ .page-home #main .industry-list a{gap:8px;padding:14px}
+ .page-home #main .industry-list a:hover{padding:14px}
+}

@@ -1,0 +1,589 @@
+
+
+/* =====================================
+   INSPAX TRAINING PAGE
+===================================== */
+
+#inspax-training {
+    --navy: #102b50;
+    --navy2: #183e6c;
+    --orange: #f28c28;
+    --ink: #263548;
+    --muted: #64748b;
+    --light: #f4f7fb;
+    --white: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--ink);
+    line-height: 1.7;
+    width: 100%;
+    overflow: hidden;
+}
+
+#inspax-training * {
+    box-sizing: border-box;
+}
+
+#inspax-training .wrap {
+    width: min(1160px, 92%);
+    margin: auto;
+}
+
+/* =====================================
+   NAVIGATION BAR
+   SAME STYLE AS FIRST NDT PAGE
+===================================== */
+
+#inspax-training .site-header {
+    background: #071626;
+    border-bottom: 1px solid rgba(255,255,255,.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+#inspax-training .nav-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 74px;
+    gap: 20px;
+    position: relative;
+}
+
+#inspax-training .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+#inspax-training .brand-badge {
+    width: 38px;
+    height: 38px;
+    background: #f5a623;
+    color: #091827;
+    font-weight: 800;
+    font-size: 15px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    letter-spacing: .5px;
+}
+
+#inspax-training .brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.15;
+}
+
+#inspax-training .brand-name {
+    color: #fff;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: .2px;
+}
+
+#inspax-training .brand-tagline {
+    color: #9fb0c3;
+    font-size: 11px;
+    margin-top: 2px;
+}
+
+#inspax-training .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+}
+
+#inspax-training .nav-menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+#inspax-training .nav-item {
+    position: relative;
+}
+
+#inspax-training .nav-link {
+    color: #eef3f8;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 12px 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    transition: color .2s ease;
+}
+
+#inspax-training .nav-link:hover,
+#inspax-training .nav-item:hover > .nav-link,
+#inspax-training .nav-item:focus-within > .nav-link {
+    color: #f5a623;
+}
+
+#inspax-training .nav-link.active {
+    color: #f5a623;
+}
+
+#inspax-training .chevron {
+    font-size: 11px;
+    opacity: .85;
+    transition: transform .2s ease;
+}
+
+#inspax-training .nav-item:hover .chevron,
+#inspax-training .nav-item:focus-within .chevron {
+    transform: rotate(180deg);
+}
+
+#inspax-training .dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 245px;
+    background: #0c2238;
+    border: 1px solid rgba(255,255,255,.12);
+    border-top: 3px solid #f5a623;
+    border-radius: 0 0 6px 6px;
+    padding: 8px 0;
+    box-shadow: 0 12px 28px rgba(0,0,0,.35);
+    z-index: 1100;
+}
+
+#inspax-training .nav-item:hover .dropdown-menu,
+#inspax-training .nav-item:focus-within .dropdown-menu {
+    display: block;
+}
+
+#inspax-training .dropdown-menu a {
+    display: block;
+    padding: 9px 16px;
+    color: #dce6f0;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    transition: background .2s ease, color .2s ease;
+}
+
+#inspax-training .dropdown-menu a:hover {
+    background: rgba(245,166,35,.14);
+    color: #f5a623;
+}
+
+#inspax-training .nav-cta {
+    display: inline-block;
+    padding: 10px 18px;
+    background: #f5a623;
+    color: #091827;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 4px;
+    white-space: nowrap;
+    transition: background .2s ease, transform .2s ease;
+}
+
+#inspax-training .nav-cta:hover {
+    background: #fff;
+    color: #091827;
+}
+
+#inspax-training .nav-toggle {
+    display: none;
+    background: transparent;
+    border: 1px solid rgba(255,255,255,.22);
+    color: #fff;
+    border-radius: 4px;
+    padding: 7px 11px;
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+/* HERO */
+
+#inspax-training .hero {
+    position: relative;
+    padding: 90px 20px;
+    background: linear-gradient(120deg, rgba(9,30,57,.97), rgba(16,57,99,.88));
+    color: white;
+    text-align: center;
+}
+
+#inspax-training .eyebrow {
+    display: inline-block;
+    color: #ffb45f;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+#inspax-training h1 {
+    color: white;
+    font-size: clamp(32px, 5vw, 52px);
+    line-height: 1.15;
+    margin: 0 auto 20px;
+    max-width: 900px;
+    font-weight: 800;
+}
+
+#inspax-training .hero p {
+    color: #e3ebf5;
+    max-width: 850px;
+    margin: auto;
+    font-size: 17px;
+}
+
+#inspax-training .hero-line {
+    width: 75px;
+    height: 4px;
+    border-radius: 4px;
+    background: var(--orange);
+    margin: 28px auto 0;
+}
+
+/* INTRO */
+
+#inspax-training .intro {
+    padding: 65px 0 35px;
+    text-align: center;
+}
+
+#inspax-training .intro h2,
+#inspax-training .advantage h2 {
+    color: var(--navy);
+    font-size: clamp(26px, 3.5vw, 36px);
+    line-height: 1.25;
+    margin: 0 0 16px;
+}
+
+#inspax-training .intro p {
+    max-width: 850px;
+    margin: auto;
+    color: var(--muted);
+}
+
+/* TRAINING CARDS */
+
+#inspax-training .training-list {
+    padding: 25px 0 70px;
+}
+
+#inspax-training .training-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: stretch;
+    gap: 35px;
+    margin: 0 0 35px;
+    background: white;
+    border: 1px solid #e5eaf1;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 28px rgba(16,43,80,.07);
+}
+
+#inspax-training .training-card:nth-child(even) .training-image {
+    order: 2;
+}
+
+#inspax-training .training-image {
+    min-height: 330px;
+    background: #e8edf4;
+}
+
+#inspax-training .training-image img {
+    width: 100%;
+    height: 100%;
+    min-height: 330px;
+    display: block;
+    object-fit: cover;
+}
+
+#inspax-training .training-content {
+    padding: 34px 32px 34px 0;
+    align-self: center;
+}
+
+#inspax-training .training-card:nth-child(even) .training-content {
+    padding: 34px 0 34px 32px;
+}
+
+#inspax-training .number {
+    display: inline-flex;
+    width: 38px;
+    height: 38px;
+    align-items: center;
+    justify-content: center;
+    background: #fff1e3;
+    color: #d96c08;
+    border-radius: 50%;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+#inspax-training h3 {
+    color: var(--navy);
+    font-size: 23px;
+    line-height: 1.3;
+    margin: 0 0 12px;
+}
+
+#inspax-training .description {
+    color: var(--muted);
+    margin: 0 0 17px;
+}
+
+#inspax-training .training-content ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+#inspax-training .training-content li {
+    position: relative;
+    padding: 0 0 11px 22px;
+    color: #435267;
+    font-size: 14px;
+}
+
+#inspax-training .training-content li:before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 9px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--orange);
+}
+
+#inspax-training .training-content li strong {
+    color: var(--navy);
+}
+
+/* ADVANTAGE */
+
+#inspax-training .advantage {
+    background: var(--light);
+    padding: 70px 0;
+}
+
+#inspax-training .advantage-intro {
+    max-width: 760px;
+    margin-bottom: 30px;
+}
+
+#inspax-training .advantage-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+#inspax-training .advantage-item {
+    background: white;
+    border-radius: 12px;
+    padding: 28px 24px;
+    border-top: 4px solid var(--orange);
+    box-shadow: 0 6px 20px rgba(16,43,80,.05);
+}
+
+#inspax-training .advantage-item h3 {
+    font-size: 19px;
+    margin: 0 0 10px;
+}
+
+#inspax-training .advantage-item p {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 0;
+}
+
+/* CTA */
+
+#inspax-training .cta {
+    padding: 65px 20px;
+    background: var(--navy);
+    text-align: center;
+    color: white;
+}
+
+#inspax-training .cta h2 {
+    color: white;
+    font-size: clamp(26px, 3.5vw, 36px);
+    margin: 0 0 12px;
+}
+
+#inspax-training .cta p {
+    color: #dce6f2;
+    max-width: 700px;
+    margin: 0 auto 25px;
+}
+
+#inspax-training .cta-button {
+    display: inline-block;
+    background: var(--orange);
+    color: white !important;
+    text-decoration: none;
+    padding: 13px 28px;
+    border-radius: 6px;
+    font-weight: 700;
+    transition: .2s ease;
+}
+
+#inspax-training .cta-button:hover {
+    background: #dc7414;
+    transform: translateY(-2px);
+}
+
+/* CONTACT */
+
+#inspax-training .contact {
+    padding: 60px 0;
+    background: #f7f9fc;
+}
+
+#inspax-training .contact h2 {
+    text-align: center;
+    color: var(--navy);
+    font-size: 30px;
+    margin: 0 0 30px;
+}
+
+#inspax-training .contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+#inspax-training .contact-item {
+    background: white;
+    padding: 24px;
+    border-radius: 10px;
+    border: 1px solid #e5eaf1;
+    text-align: center;
+}
+
+#inspax-training .contact-item h3 {
+    color: var(--navy);
+    font-size: 17px;
+    margin: 0 0 8px;
+}
+
+#inspax-training .contact-item p {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 0;
+}
+
+#inspax-training .contact-item a {
+    color: var(--navy2);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* NAVBAR MOBILE RESPONSIVE */
+
+@media(max-width:960px) {
+
+    #inspax-training .nav-toggle {
+        display: inline-block;
+    }
+
+    #inspax-training .nav-right {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #071626;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 14px 5% 20px;
+        border-bottom: 1px solid rgba(255,255,255,.12);
+    }
+
+    #inspax-training .nav-right.open {
+        display: flex;
+    }
+
+    #inspax-training .nav-menu {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+    }
+
+    #inspax-training .nav-link {
+        width: 100%;
+        justify-content: space-between;
+        padding: 10px 0;
+    }
+
+    #inspax-training .dropdown-menu {
+        position: static;
+        background: rgba(255,255,255,.04);
+        border: none;
+        border-left: 2px solid #f5a623;
+        border-radius: 0;
+        box-shadow: none;
+        padding: 4px 0 8px 12px;
+    }
+
+    #inspax-training .nav-item.open .dropdown-menu {
+        display: block;
+    }
+
+    #inspax-training .nav-cta {
+        text-align: center;
+        margin-top: 12px;
+    }
+}
+
+/* PAGE RESPONSIVE */
+
+@media(max-width:800px) {
+
+    #inspax-training .training-card {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    #inspax-training .training-card:nth-child(even) .training-image {
+        order: 0;
+    }
+
+    #inspax-training .training-image,
+    #inspax-training .training-image img {
+        min-height: 240px;
+        max-height: 320px;
+    }
+
+    #inspax-training .training-content,
+    #inspax-training .training-card:nth-child(even) .training-content {
+        padding: 26px 24px 30px;
+    }
+
+    #inspax-training .advantage-grid,
+    #inspax-training .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #inspax-training .hero {
+        padding: 70px 18px;
+    }
+}
+

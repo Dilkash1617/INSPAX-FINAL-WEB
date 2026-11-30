@@ -1,0 +1,10 @@
+/* Responsive replacement photographs; no CSS edits needed when changing src. */
+.ix-service img.ix-manual-image,
+img.ix-manual-image {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 10px;
+}

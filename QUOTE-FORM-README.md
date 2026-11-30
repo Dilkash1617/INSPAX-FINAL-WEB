@@ -1,0 +1,1 @@
+Shared quote dialog. Run using Live Server. Submit Enquiry opens WhatsApp +91 9068298693; Send via Email opens info@inspax.in (existing website address). Both require the visitor to send the prepared message. Browser and device testing pending. Existing page HTML unchanged.

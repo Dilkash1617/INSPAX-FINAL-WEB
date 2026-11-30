@@ -1,0 +1,24 @@
+{
+  ".": {
+    "changed_html": 186,
+    "removed_duplicate_fallbacks": 2,
+    "backgrounds": 12,
+    "homepage_unchanged": true
+  },
+  "COMPLETE_INSPAX/Inspax-main": {
+    "changed_html": 186,
+    "removed_duplicate_fallbacks": 2,
+    "backgrounds": 12,
+    "homepage_unchanged": true
+  }
+}
+Image slots: 466
+Remaining SVG image markup: 0
+Missing replacement paths: 0
+Existing SVG asset files retained to avoid breaking other references.
+
+JavaScript syntax checks: passed (root main.js and services.js).
+New CSS parse checks: passed.
+Chromium sample checks:
+['Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:34413/CRACK-ASSESSMENT-MONITORING-inde.html\nCall log:\n  - navigating to "http://127.0.0.1:34413/CRACK-ASSESSMENT-MONITORING-inde.html", waiting until "domcontentloaded"\n']
+Full interactive form/navigation and all-page visual testing not performed.

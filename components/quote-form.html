@@ -1,0 +1,100 @@
+<dialog aria-labelledby="ix-quote-title" id="ix-quote-dialog">
+  <div class="ix-q-head">
+    <h2 id="ix-quote-title">Tell us about your requirement</h2>
+    <button aria-label="Close enquiry form" data-quote-close="" type="button">
+      ×
+    </button>
+  </div>
+  <p>
+    Share your technical requirement and supporting documents with our team.
+  </p>
+  <form id="ix-quote-form" method="post" enctype="multipart/form-data">
+    <div class="ix-q-grid">
+      <label
+        >Full name *<input
+          autocomplete="name"
+          maxlength="100"
+          name="name"
+          required="" /></label
+      ><label
+        >Company name *<input
+          autocomplete="organization"
+          maxlength="150"
+          name="company"
+          required="" /></label
+      ><label
+        >Business email *<input
+          autocomplete="email"
+          maxlength="254"
+          name="email"
+          required=""
+          type="email" /></label
+      ><label
+        >Phone<input
+          autocomplete="tel"
+          maxlength="30"
+          name="phone"
+          type="tel" /></label
+      ><label
+        >Industry<select name="industry" required="">
+          <option value="">Select your industry</option>
+          <option>Renewable Energy (Solar EPC, Wind Energy)</option>
+          <option>Manufacturing QA/QC</option>
+          <option>Oil &amp; Gas and Petrochemicals</option>
+          <option>Power (Thermal &amp; Renewable)</option>
+          <option>Transmission &amp; Distribution</option>
+          <option>Industrial &amp; Infrastructure Projects</option>
+          <option>Water &amp; Utilities</option>
+          <option>Railways</option>
+          <option>Metro Rail</option>
+          <option>Ropeway Infrastructure</option>
+          <option>Data Centers</option>
+          <option>Ports &amp; Marine</option>
+          <option>Warehousing &amp; Industrial Parks</option>
+          <option>Heavy Fabrication</option>
+          <option>Chemical Plants</option>
+          <option>Semiconductor Plants</option>
+          <option>Aerospace Manufacturing</option>
+          <option>Steel Plants</option>
+          <option>Other</option>
+        </select></label
+      ><label>
+        Required service
+        <input
+          type="text"
+          name="service"
+          data-quote-search=""
+          list="ix-service-options"
+          placeholder="Select or search a service"
+          autocomplete="off"
+          required
+          style="width: 100%; box-sizing: border-box"
+        />
+        <datalist id="ix-service-options"></datalist>
+      </label>
+      <label>Project location<input maxlength="150" name="location" /></label
+      ><label class="ix-q-full"
+        >Brief scope / requirements<textarea
+          maxlength="1200"
+          name="scope"
+          placeholder="Describe the component, inspection method, quantity, applicable code, timeline or training requirement."
+          rows="5"
+        ></textarea></label
+      ><label class="ix-q-full"
+        >Upload supporting document (optional)<input
+          accept=".pdf,.docx,.xlsx,.jpg,.jpeg,.png"
+          name="document"
+          type="file"
+        /><small
+          >Maximum 5 MB. Only share documents you are authorized to
+          disclose.</small
+        ></label
+      >
+    </div>
+    <p aria-live="polite" data-quote-status="" role="status"></p>
+    <div class="ix-q-actions"><button type="submit">Send Enquiry</button></div>
+    <small
+      >Your enquiry will be sent to our team by email.</small
+    >
+  </form>
+</dialog>
