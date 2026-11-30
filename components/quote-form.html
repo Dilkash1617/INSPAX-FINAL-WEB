@@ -60,17 +60,9 @@
         </select></label
       ><label>
         Required service
-        <input
-          type="text"
-          name="service"
-          data-quote-search=""
-          list="ix-service-options"
-          placeholder="Select or search a service"
-          autocomplete="off"
-          required
-          style="width: 100%; box-sizing: border-box"
-        />
-        <datalist id="ix-service-options"></datalist>
+        <select name="service" required>
+          <option value="">Select your service</option>
+        </select>
       </label>
       <label>Project location<input maxlength="150" name="location" /></label
       ><label class="ix-q-full"
@@ -93,8 +85,6 @@
     </div>
     <p aria-live="polite" data-quote-status="" role="status"></p>
     <div class="ix-q-actions"><button type="submit">Send Enquiry</button></div>
-    <small
-      >Your enquiry will be sent to our team by email.</small
-    >
+    <small>Your enquiry will be sent to our team by email.</small>
   </form>
 </dialog>

@@ -286,8 +286,12 @@
         "Other / multiple services",
       ]),
     ];
-    const list = input.form.querySelector("#ix-service-options");
-    list.replaceChildren(...names.map((n) => new Option(n, n)));
+    const choices =
+      selected && !names.includes(selected) ? [...names, selected] : names;
+    input.replaceChildren(
+      new Option("Select your service", ""),
+      ...choices.map((n) => new Option(n, n)),
+    );
     input.value = selected;
   }
   function loadQuote() {
@@ -300,29 +304,6 @@
       dialog
         .querySelector("[data-quote-close]")
         .addEventListener("click", () => dialog.close());
-      // Convert the original two-field form to a single searchable input.
-      const oldService = form.elements.service;
-      let input = oldService;
-      if (oldService.tagName === "SELECT") {
-        const search = form.querySelector("[data-quote-search]");
-        input = document.createElement("input");
-        input.className = oldService.className;
-        oldService.replaceWith(input);
-        search?.remove();
-      }
-      input.type = "text";
-      input.name = "service";
-      input.required = true;
-      input.autocomplete = "off";
-      input.placeholder = "Select or search a service";
-      input.setAttribute("list", "ix-service-options");
-      input.style.width = "100%";
-      input.style.boxSizing = "border-box";
-      if (!form.querySelector("#ix-service-options")) {
-        const list = document.createElement("datalist");
-        list.id = "ix-service-options";
-        input.after(list);
-      }
       let submitting = false;
       form.addEventListener("submit", async (e) => {
         e.preventDefault();
