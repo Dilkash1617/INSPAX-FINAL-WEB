@@ -460,3 +460,117 @@
 
   init();
 })();
+
+/* Equipment search: independent of service registry and quotation form. */
+(() => {
+  const norm = (value) =>
+    String(value || "")
+      .toLowerCase()
+      .replace(/[^\p{L}\p{N}]+/gu, " ")
+      .trim();
+  const matches = (value, query) =>
+    norm(query)
+      .split(" ")
+      .every((word) => norm(value).includes(word));
+  function setupEquipmentSearch() {
+    const input = document.querySelector("[data-equipment-search]");
+    const results = document.querySelector("[data-equipment-results]");
+    if (input && results && !input.dataset.equipmentReady) {
+      input.dataset.equipmentReady = "true";
+      const status = document.querySelector("[data-equipment-status]");
+      const disciplines = [];
+      let discipline, group;
+      for (const el of results.children) {
+        if (el.tagName === "H3") {
+          discipline = { el, groups: [] };
+          disciplines.push(discipline);
+        } else if (el.querySelector("strong")) {
+          group = { el, items: [] };
+          discipline.groups.push(group);
+        } else if (group) group.items.push(el);
+      }
+      function filter() {
+        let count = 0;
+        for (const d of disciplines) {
+          let visible = false;
+          for (const g of d.groups) {
+            const context = d.el.textContent + " " + g.el.textContent;
+            const groupMatch = matches(context, input.value);
+            let itemMatch = false;
+            for (const item of g.items) {
+              const show = matches(
+                context + " " + item.textContent,
+                input.value,
+              );
+              item.hidden = !show;
+              itemMatch ||= show;
+              if (show) count++;
+            }
+            g.el.hidden = !(groupMatch || itemMatch);
+            visible ||= !g.el.hidden;
+          }
+          d.el.hidden = !visible;
+        }
+        if (status)
+          status.textContent = count
+            ? `${count} matching equipment entries`
+            : "No matching equipment found.";
+        results.scrollTop = 0;
+      }
+      input.addEventListener("input", filter);
+      filter();
+    }
+    const search = document.querySelector("[data-equipment-directory-search]");
+    if (search && !search.dataset.equipmentReady) {
+      search.dataset.equipmentReady = "true";
+      const status = document.querySelector(
+        "[data-equipment-directory-status]",
+      );
+      const sections = [...document.querySelectorAll(".eq-page section")];
+      function filter() {
+        let count = 0;
+        for (const section of sections) {
+          let visible = false;
+          for (const card of section.querySelectorAll(".eq-card")) {
+            const context =
+              section.querySelector("h2").textContent +
+              " " +
+              card.querySelector("h3").textContent;
+            let found = false;
+            for (const item of card.querySelectorAll("li")) {
+              const name = [...item.childNodes]
+                .filter((n) => n.nodeType === 3)
+                .map((n) => n.textContent)
+                .join(" ");
+              const show = matches(context + " " + name, search.value);
+              item.hidden = !show;
+              found ||= show;
+              if (show) count++;
+            }
+            card.hidden = !(found || matches(context, search.value));
+            visible ||= !card.hidden;
+          }
+          section.hidden = !visible;
+        }
+        if (status)
+          status.textContent = count
+            ? `${count} matching equipment entries`
+            : "No matching equipment found.";
+      }
+      search.addEventListener("input", filter);
+      filter();
+    }
+  }
+  // The shared navbar is fetched asynchronously and can replace fallback markup.
+  const start = () => {
+    setupEquipmentSearch();
+    const mount = document.querySelector('[data-component="navbar"]');
+    if (mount)
+      new MutationObserver(setupEquipmentSearch).observe(mount, {
+        childList: true,
+      });
+  };
+  if (document.readyState === "loading")
+    document.addEventListener("DOMContentLoaded", start, { once: true });
+  else start();
+})();
